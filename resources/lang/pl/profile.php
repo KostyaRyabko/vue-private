@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'address' => 'Adres',
+    'change_password_button' => 'Zmień hasło',
+    'city' => 'Miejscowość',
+    'customer' => 'Firma',
+    'customer_mail_contact' => 'E-mail do osoby kontaktowej COT',
+    'email' => 'E-mail',
+    'email_to_support_button' => 'Wyślij',
+    'extra_invoice_email' => 'Alt.mail faktura',
+    'invoice_email' => 'Adres email faktury',
+    'org_id' => 'Numer organizacji',
+    'new_password' => 'Nowe hasło',
+    'old_password' => 'Aktualne hasło',
+    'password_confirmation' => 'Potwierdź nowe hasło',
+    'phone' => 'Telefon',
+    'primary_contact' => 'Osoba kontaktowa COT',
+    'profile' => 'Profil',
+    'support' => 'Pomoc',
+    'support_message' => 'Wiadomość',
+    'translation_category_import' => 'Import tłumaczeń',
+    'translation_parameter_import' => 'Importuje tłumaczenie',
+    'user_info' => 'Informacje',
+    'user_name' => 'Nazwa',
+    'vat' => 'Nummer VAT',
+    'zip' => 'Kod pocztowy',
+    'comment' => 'Komentarz',
+    'fakturamail' => 'Adres e-mail do faktury'
+];

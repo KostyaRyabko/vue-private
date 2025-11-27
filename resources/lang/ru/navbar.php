@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'objects' => 'Рабочие места',
+    'profile' => 'Профиль',
+    'logout' => 'Выйти',
+    'login' => 'Войти',
+    'home' => 'Главная страница',
+    'tool' => 'Аренда',
+    'material' => 'Материал',
+    'orders' => 'Заказы',
+    'wishlist' => 'Избранное',
+    'liveStats' => 'Складская статистика',
+    'sellersStats' => 'Статистика продаж',
+    'statistic' => 'Статистика',
+    'clothes' => 'Одежда',
+    'transfers' => 'Трансферы',
+    'about-us' => 'О нас',
+    'contact-us' => 'Свяжитесь с нами',
+    'account' => 'Аккаунт',
+    'customer' => [
+        'customer' => 'Клиент',
+        'contacts' => 'Контактная информация'
+    ],
+    'search' => 'Что Вы ищете?',
+    'cart' => 'Корзина',
+    'terms_and_conditions' => 'Общие условия',
+    'loan' => 'Взять в аренду',
+    'boxes' => [
+        'category-1' => 'Аренда',
+        'category-2' => 'Метизы',
+        'category-3' => 'Строительные и прочие расходные материалы',
+    ],
+    'show_more' => 'Показать больше',
+    'no_results' => 'Нет результатов',
+    'police-report' => 'Полицейский рапорт',
+    'products' => 'Produkter',
+    'categories' => 'Kategorier',
+    'driver_order' => 'Планирование маршрута',
+    'stock' => 'Склад',
+];

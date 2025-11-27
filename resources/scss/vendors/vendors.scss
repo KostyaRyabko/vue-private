@@ -1,0 +1,25 @@
+@import '~bootstrap/scss/bootstrap-reboot';
+@import '~bootstrap/scss/bootstrap-grid';
+@import '~bootstrap/scss/utilities/text';
+@import '~bootstrap/scss/utilities/sizing';
+@import '~bootstrap/scss/nav';
+
+@import '~@splidejs/splide/dist/css/splide.min.css';
+@import '~@splidejs/splide/dist/css/themes/splide-default.min.css';
+
+$fa-font-path: '../webfonts/FontAwesome';
+@import 'font-awesome/fontawesome';
+@import 'font-awesome/solid';
+@import 'font-awesome/regular';
+@import 'font-awesome/light';
+@import 'stellarnav';
+@import 'ion.rangeSlider';
+@import 'fotorama';
+@import 'toastify';
+@import 'flatpickr.min';
+@import 'select2';
+@import 'tablesorter';
+@import 'theme.bootstrap_4.min';
+@import '~timepicker/jquery.timepicker.min.css';
+@import 'jquery.timepicker';
+@import './vue-select';

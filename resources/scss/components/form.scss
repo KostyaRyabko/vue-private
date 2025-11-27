@@ -1,0 +1,452 @@
+@use 'sass:map';
+@import '../utilities/utilities';
+
+::-webkit-input-placeholder {
+  color: $faint-strong;
+}
+
+:-ms-input-placeholder {
+  color: $faint-strong;
+}
+
+::placeholder {
+  color: $faint-strong;
+}
+
+$border-regular: 1px solid rgba($faint-strong, 0.6);
+$border-focus: 1px solid rgba($accent-strong, 0.75);
+$border-hover: 1px solid $faint-strong;
+
+.form {
+  &-field {
+    color: $base-color;
+    position: relative;
+    margin-bottom: 1rem;
+    > .position-icon {
+      position: absolute;
+      font-size: 1em;
+      top: 0.5em;
+      right: 0.7em;
+      color: rgba($base-strong, 0.7);
+      z-index: 2;
+
+      ~ [class*='form-input'],
+      ~ [class*='form-select'] {
+        padding-left: 2em;
+      }
+
+      &.is-small {
+        top: 0.8em;
+        font-size: 0.8em;
+      }
+
+      &.is-large {
+        top: 0.95em;
+        font-size: 1.2em;
+      }
+    }
+    &[data-icon] {
+      &::after {
+        @media only screen and (min-width: 576px) {
+          content: attr(data-icon);
+          position: absolute;
+          z-index: 10;
+          font-family: 'Font Awesome 5 Pro';
+          font-weight: 300;
+          color: $faint-strong;
+          left: 0.75em;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+
+      > [class*='select'],
+      > [class*='input'] {
+        padding-left: 2.5em;
+      }
+    }
+  }
+
+  &-label {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 0.2rem;
+  }
+
+  &-select,
+  &-input {
+    color: black;
+    border-radius: map.get($radius, input);
+    display: inline-block;
+    width: 100%;
+    border: $border-regular;
+    padding: 8px 16px;
+    box-shadow: 0 0 0 0 transparent;
+    background-color: white;
+    position: relative;
+
+    &:hover {
+      border: $border-hover;
+    }
+
+    &:focus {
+      border: $border-focus;
+      box-shadow: 0 0 0 0.2rem rgba($secondary, 0.35);
+      outline: none;
+    }
+
+    &[disabled] {
+      opacity: 0.5;
+    }
+
+    &.is-small {
+      font-size: 0.9rem;
+      padding: calc(0.5em - 1px) 0.7em;
+    }
+
+    &.is-micro {
+      font-size: 0.8rem;
+      padding: calc(0.2em - 1px) 0.35em;
+    }
+    &.border-danger {
+      border: 1px solid rgba($critic-strong, 0.75);
+    }
+  }
+
+  &-select {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    background: white
+    url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIGlkPSJDYXBhXzEiIHg9IjBweCIgeT0iMHB4IiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDI5Mi4zNjIgMjkyLjM2MiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMjkyLjM2MiAyOTIuMzYyOyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+PGc+PGc+Cgk8cGF0aCBkPSJNMjg2LjkzNSw2OS4zNzdjLTMuNjE0LTMuNjE3LTcuODk4LTUuNDI0LTEyLjg0OC01LjQyNEgxOC4yNzRjLTQuOTUyLDAtOS4yMzMsMS44MDctMTIuODUsNS40MjQgICBDMS44MDcsNzIuOTk4LDAsNzcuMjc5LDAsODIuMjI4YzAsNC45NDgsMS44MDcsOS4yMjksNS40MjQsMTIuODQ3bDEyNy45MDcsMTI3LjkwN2MzLjYyMSwzLjYxNyw3LjkwMiw1LjQyOCwxMi44NSw1LjQyOCAgIHM5LjIzMy0xLjgxMSwxMi44NDctNS40MjhMMjg2LjkzNSw5NS4wNzRjMy42MTMtMy42MTcsNS40MjctNy44OTgsNS40MjctMTIuODQ3QzI5Mi4zNjIsNzcuMjc5LDI5MC41NDgsNzIuOTk4LDI4Ni45MzUsNjkuMzc3eiIgZGF0YS1vcmlnaW5hbD0iIzAwMDAwMCIgY2xhc3M9ImFjdGl2ZS1wYXRoIiBzdHlsZT0iZmlsbDojMEIxMDIzIiBkYXRhLW9sZF9jb2xvcj0iIzAwMDAwMCI+PC9wYXRoPgo8L2c+PC9nPiA8L3N2Zz4=)
+    no-repeat calc(100% - 0.5em) center / 0.6em;
+    cursor: pointer;
+    padding-right: 2rem;
+  }
+
+  &-select::-ms-expand {
+    display: none;
+  }
+
+  &-selector {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+
+    &:focus ~ .form-label::before {
+      box-shadow: 0 0 0 rgba($secondary, 0.2);
+    }
+
+    ~ [class*='label'] {
+      cursor: pointer;
+      position: relative;
+      width: auto;
+      font-size: 0.95rem;
+      padding-left: 1.85rem;
+      &:hover {
+        &::before {
+          border: $border-hover;
+        }
+      }
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        transition: $transition;
+        width: 1.25rem;
+        height: 1.25rem;
+        left: 0;
+        top: 0.07rem;
+      }
+
+      &::before {
+        pointer-events: none;
+        background-color: white;
+        border: $border-regular;
+        z-index: 1;
+      }
+
+      &::after {
+        z-index: 2;
+        transform: scale(0);
+        opacity: 0;
+      }
+    }
+
+    &[disabled] {
+      ~ .form-label {
+        cursor: not-allowed;
+        opacity: 0.4;
+
+        &::before,
+        &::after {
+          opacity: 0.7 !important;
+        }
+      }
+    }
+
+    &:checked {
+      ~ .form-label {
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+    // Type radio
+    &[type='radio'] {
+      ~ [class*='label'] {
+        &::before,
+        &::after {
+          border-radius: 50%;
+        }
+
+        &::after {
+          background-color: $accent-strong;
+          border: 1px solid transparent;
+        }
+      }
+
+      &:checked {
+        ~ [class*='label'] {
+          &::before {
+            border-color: $accent-strong;
+          }
+
+          &::after {
+            transform: scale(0.6);
+          }
+        }
+      }
+    }
+
+    // Type checkbox
+    &[type='checkbox'] {
+      ~ [class*='label'] {
+        &::before,
+        &::after {
+          border-radius: 0.2rem;
+        }
+
+        &::before {
+          // background-color: transparent;
+        }
+
+        &::after {
+          background: transparent
+          url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJDYXBhXzEiIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDUxNS41NTYgNTE1LjU1NiIgaGVpZ2h0PSI1MTIiIHZpZXdCb3g9IjAgMCA1MTUuNTU2IDUxNS41NTYiIHdpZHRoPSI1MTIiPjxnPjxwYXRoIGQ9Im0wIDI3NC4yMjYgMTc2LjU0OSAxNzYuODg2IDMzOS4wMDctMzM4LjY3Mi00OC42Ny00Ny45OTctMjkwLjMzNyAyOTAtMTI4LjU1My0xMjguNTUyeiIgZGF0YS1vcmlnaW5hbD0iIzAwMDAwMCIgY2xhc3M9ImFjdGl2ZS1wYXRoIiBzdHlsZT0iZmlsbDojRkZGRkZGIiBkYXRhLW9sZF9jb2xvcj0iIzAwMDAwMCI+PC9wYXRoPjwvZz4gPC9zdmc+)
+          no-repeat center / 0.7rem;
+        }
+      }
+
+      &:checked {
+        ~ [class*='label'] {
+          &::before {
+            background-color: $accent-strong;
+            border-color: transparent;
+          }
+
+          &::after {
+            transform: scale(1);
+          }
+        }
+      }
+    }
+  }
+}
+
+select.form-input {
+  cursor: pointer;
+}
+#add_seller {
+  background-image: linear-gradient(45deg, transparent 50%, #4A6671 50%), linear-gradient(135deg, #4A6671 50%, transparent 50%);
+  background-position: calc(100% - 20px) calc(1.2em + 2px), calc(100% - 15px) calc(1.2em + 2px), calc(100% - 2.5em) 50%;
+  background-size: 5px 5px, 5px 5px, 1px 1.5em;
+  background-repeat: no-repeat;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.invalid-feedback {
+  color: $critic-strong;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+  line-height: 40px;
+  font-size: 14px;
+}
+.select2-container .select2-selection--single {
+  height: 40px;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 40px;
+}
+
+.select2-container .select2-selection--multiple {
+  min-height: 40px;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__rendered {
+  margin-top: 4px;
+}
+
+.select2-container--default .select2-selection--single,
+.select2-selection.select2-selection--multiple {
+  border-radius: $elem-border-radius;
+  background: white;
+  border-color: rgba($faint-strong, 0.6);
+}
+
+.select2-container--default.select2-container--focus .select2-selection--multiple {
+  border-color: rgba($faint-strong, 0.6);
+}
+
+/*.select2-selection.select2-selection--multiple {
+  border : 1px solid #DFF8EB;
+  color: #4A6671;
+  background : #F7FAFB;
+}*/
+
+.select2-container--default .select2-search--inline .select2-search__field::placeholder {
+  color: #999;
+}
+
+.select2-container {
+  z-index: 9910;
+  @include media(lg) {
+    min-width: 300px !important;
+  }
+}
+
+.wishlist-filter {
+  .select2-container {
+    z-index: 9890;
+  }
+}
+
+.driver-order-container .select2-container {
+  min-width: auto !important;
+}
+
+.search {
+  margin-left: 35px;
+
+  &-icon {
+    &::after {
+      content: attr(data-icon);
+      position: absolute;
+      z-index: 9911;
+      font-family: 'Font Awesome 5 Pro';
+      font-weight: 300;
+      color: #c4c4c4;
+      left: 0.75em;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+.select-customer {
+  .select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 40px;
+  }
+  .select2-container .select2-selection--single {
+    height: 40px;
+  }
+  .select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 40px;
+  }
+
+  .select2 {
+    width: 100% !important;
+  }
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.border-danger,
+.has-error {
+  border: 1px solid rgba($critic-strong, 0.75) !important;
+}
+
+.delete-comment {
+  cursor: pointer;
+}
+
+.comment-block-ellipsis.editor input {
+  max-width: 100%;
+}
+
+#form-tags-listing + .select2-container {
+  height: 100%;
+  .select2-selection {
+    height: 100%;
+  }
+}
+#add-tags-listing-form {
+  .button-container {
+    @media (max-width: 767px) {
+      margin-top: 1rem;
+    }
+  }
+}
+
+.input-with-button {
+  position: relative;
+
+  .form-input {
+    padding-right: 58px;
+  }
+
+  .input-button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    min-width: 49px;
+    height: 100%;
+
+    &:focus {
+      outline: none;
+    }
+  }
+}
+.header-input {
+  height: 40px;
+  line-height: 40px;
+  font-size: 14px;
+}
+
+.form-input.is-extra-small {
+  padding: 0.4em 1em;
+
+  &.qty-input {
+    width: 40px !important;
+  }
+}
+
+.qty-input {
+  background-color: $light;
+  text-align: center;
+}
+
+.form-input-default {
+  border-radius: 4px;
+  border: 1px solid rgba($secondary, 0.05);
+  color: $secondary;
+  &:focus {
+    outline: 1px solid $secondary;
+  }
+}
+
+.select2-container--default .select2-selection--single,
+.select2-selection.select2-selection--multiple {
+  border-radius: map.get($radius, input);
+}

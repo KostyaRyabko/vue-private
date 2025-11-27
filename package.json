@@ -1,0 +1,60 @@
+{
+    "private": true,
+    "engines": {
+        "node": "16",
+        "npm": "8"
+    },
+    "scripts": {
+        "dev": "mix",
+        "watch": "mix watch",
+        "hot": "mix watch --hot",
+        "build": "mix --production"
+    },
+    "devDependencies": {
+        "browser-sync": "^2.27.10",
+        "google-charts": "^2.0.0",
+        "laravel-mix": "^6.0.49",
+        "prettier": "2.8.1",
+        "sass": "^1.56.2",
+        "sass-loader": "^13.2.0",
+        "vue-loader": "^17.0.1",
+        "vue-template-compiler": "^2.7.14"
+    },
+    "dependencies": {
+        "@alpinejs/collapse": "^3.10.5",
+        "@googlemaps/js-api-loader": "^1.11.1",
+        "@splidejs/splide": "^4.1.4",
+        "@vuepic/vue-datepicker": "^5.3.0",
+        "@vueuse/components": "^10.7.0",
+        "@vueuse/core": "^10.7.0",
+        "alpinejs": "^3.10.5",
+        "axios": "^0.21.1",
+        "bootstrap": "^4.6.2",
+        "ctxmenu": "^1.5.0",
+        "dayjs": "^1.11.7",
+        "dompurify": "^3.0.11",
+        "flatpickr": "^4.6.9",
+        "ion-rangeslider": "^2.3.1",
+        "jinplace": "^1.2.1",
+        "lodash": "^4.17.21",
+        "melanke-watchjs": "^1.5.2",
+        "micromodal": "^0.4.10",
+        "moment": "^2.29.1",
+        "nunjucks": "^3.2.2",
+        "pinia": "^2.0.22",
+        "primevue": "^3.40.1",
+        "select2": "^4.1.0-rc.0",
+        "sortablejs": "^1.15.0",
+        "tablesorter": "^2.31.3",
+        "timepicker": "^1.13.18",
+        "toastr": "^2.1.4",
+        "tui-calendar": "^1.15.1",
+        "validator": "^13.7.0",
+        "vue": "^3.4.19",
+        "vue-awesome-paginate": "^1.1.46",
+        "vue-i18n": "^9.2.2",
+        "vue-router": "^4.2.5",
+        "vue-select": "^4.0.0-beta.5",
+        "vue3-popper": "^1.5.0"
+    }
+}

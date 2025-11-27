@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'profile' => 'Profil',
+    'user_name' => 'Namn',
+    'user_info' => 'Information',
+    'email' => 'E-post',
+    'phone' => 'Telefon',
+    'customer' => 'Företag',
+    'invoice_email' => 'Fakturamail',
+    'org_id' => 'Org.nr',
+    'address' => 'Adress',
+    'zip' => 'Postnummer',
+    'city' => 'Ort',
+    'primary_contact' => 'Kontaktperson COT',
+    'customer_mail_contact' => 'E-post till kontaktperson COT',
+    'extra_invoice_email' => 'Alt. Fakturamail',
+    'vat' => 'Momsregistreringsnummer',
+    'old_password' => 'Nuvarande lösenord',
+    'new_password' => 'Nytt lösenord',
+    'password_confirmation' => 'Bekräfta nytt lösenord',
+    'change_password_button' => 'Byt lösenord',
+    'support_message' => 'Meddelande',
+    'email_to_support_button' => 'Skicka',
+    'support' => 'Support',
+    'translation_category_import' => 'Import av översättningar',
+    'translation_parameter_import' => 'Importerar parameteröversättningar',
+    'comment' => 'Kommentar',
+    'fakturamail' => 'Fakturering e-postadress'
+];

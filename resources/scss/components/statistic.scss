@@ -1,0 +1,854 @@
+.statistic {
+  padding: 0;
+
+  &-green {
+    &-text {
+      color: #a0ba2c;
+    }
+
+    &-bg {
+      background: #a0ba2c !important;
+    }
+  }
+
+  &-red {
+    &-text {
+      color: #e11212;
+    }
+
+    &-bg {
+      background: #e11212 !important;
+    }
+  }
+
+  &-blue {
+    &-text {
+      color: #208bc8;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 45px;
+    }
+
+    &-bg {
+      background: #208bc8;
+    }
+  }
+
+  &-orange {
+    &-bg {
+      background: #f87f02;
+    }
+  }
+
+  &-info-row {
+    &-title {
+      color: #9a9a9a;
+      font-weight: 500;
+      //width: 75px;
+    }
+  }
+
+  &-title {
+    font-size: 20px;
+    color: #302e2e;
+    font-weight: 600;
+    white-space: nowrap;
+    @media screen and (max-width: 1880px) and (min-width: 1601px) {
+      font-size: unset;
+    }
+
+    @media screen and (max-width: 1400px) {
+      font-size: unset;
+    }
+  }
+
+  &-main-title {
+    font-size: 32px;
+    color: #302e2e;
+    font-weight: 600;
+  }
+
+  &-wrapper {
+    background: #e5eff1;
+    min-height: calc(100vh - 100px);
+  }
+
+  &-container {
+    max-width: 80vw;
+    margin: auto;
+    margin-bottom: 50px;
+
+    &-grid {
+      max-width: 80vw;
+      margin: auto;
+
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-rows: auto;
+      grid-template-areas:
+        'income ordered packed delivered'
+        'income orders orders delivered'
+        'income orders orders delivered'
+        'DaR DaR DaR DaR'
+        'last_orders last_orders last_orders last_orders';
+
+      @media screen and (max-width: 1600px) {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+          'income ordered delivered'
+          'income packed delivered'
+          'orders orders orders'
+          'last_orders last_orders last_orders'
+          'DaR DaR DaR';
+
+        .ordered,
+        .packed {
+          min-height: 175px;
+        }
+        .express,
+        .delivered {
+          height: auto;
+        }
+      }
+
+      @media screen and (max-width: 1100px) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+          'income ordered'
+          'income delivered'
+          'packed delivered'
+          'orders orders'
+          'DaR DaR'
+          'last_orders last_orders';
+
+        .ordered,
+        .packed {
+          min-height: 175px;
+        }
+        .express,
+        .delivered {
+          height: auto;
+        }
+      }
+
+      @media screen and (max-width: 750px) {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+          'income'
+          'ordered'
+          'packed'
+          'delivered'
+          'orders'
+          'DaR'
+          'last_orders';
+
+        .ordered,
+        .packed {
+          min-height: 175px;
+        }
+        .express,
+        .delivered {
+          height: auto;
+        }
+      }
+
+      gap: 1.5rem 1.5rem;
+
+      .income {
+        grid-area: income;
+      }
+
+      .ordered {
+        grid-area: ordered;
+      }
+
+      .packed {
+        grid-area: packed;
+      }
+
+      .delivered {
+        grid-area: delivered;
+      }
+
+      .orders {
+        grid-area: orders;
+      }
+
+      .express {
+        grid-area: express;
+      }
+
+      .DaR {
+        grid-area: DaR;
+      }
+
+      .last_orders {
+        grid-area: last_orders;
+
+        .row div.col-3 > .row {
+          height: 100%;
+        }
+      }
+    }
+  }
+
+  &-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &-row {
+    ul {
+      list-style: none;
+      margin-bottom: 0;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 0;
+    }
+  }
+
+  &-info-col {
+  }
+
+  &-box {
+    width: 100%;
+    background: #fff;
+    box-shadow: 0px 4px 4px 0px #00000008;
+    min-width: 320px;
+    padding: 20px 20px 7px;
+    border: 1px solid #d1d1d1;
+    border-radius: 4px;
+
+    @media screen and (max-width: 1550px) {
+      min-width: 250px;
+    }
+
+    &-title {
+      font-size: 20px;
+      color: #245571;
+    }
+
+    // ul {
+    //   margin-bottom: 120px;
+    //   @media screen and (max-width: 1850px) {
+    //     margin-bottom: 0;
+    //   }
+    // }
+
+    &-users-list {
+      display: flex;
+
+      li {
+        position: relative;
+        margin-left: 60px;
+        @media screen and (max-width: 1475px) {
+          min-width: 55px;
+          margin-left: 30px;
+          margin-right: 40px;
+        }
+
+        // &:not(:first-child) {
+        // margin-left: 60px;
+        // }
+
+        .user-color {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          border-radius: 50%;
+          left: -20px;
+          height: 10px;
+          width: 10px;
+        }
+      }
+    }
+  }
+
+  &-tabs {
+    margin: 30px 0;
+
+    padding: 3px 0;
+    max-width: 390px;
+
+    @media screen and (max-width: 580px) {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input {
+      display: none;
+
+      &:checked + label {
+        background: #208bc8;
+        color: #fff;
+        box-shadow: 0px 0px 5px 0px #00000000;
+        border: 1px solid #d1d1d1;
+      }
+    }
+  }
+
+  &-tab {
+    margin-bottom: 0;
+    padding: 10px 40px;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-weight: 600;
+    border-radius: 5px;
+    position: relative;
+
+    @media screen and (min-width: 581px) {
+      &:not(:nth-child(2)) {
+        &:before {
+          content: '';
+          position: absolute;
+          left: -3px;
+          top: 0;
+          height: 100%;
+          width: 1px;
+          background: #9696a0;
+        }
+      }
+    }
+  }
+
+  &-table {
+    width: 100%;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0px 4px 4px 0px #00000008;
+    min-height: 200px;
+
+    &-row {
+      margin-top: 20px;
+      margin-bottom: 20px;
+
+      &:not(:last-child) {
+        border-bottom: 1px solid #c4c4c4;
+      }
+    }
+
+    &-title {
+      color: #245571;
+      font-weight: 600;
+
+      padding-bottom: 20px;
+      font-size: 20px;
+    }
+
+    &-text {
+      font-weight: 500;
+      color: #302e2e;
+      position: relative;
+
+      &-modal {
+        display: none;
+        position: absolute;
+        background: #a0ba2c;
+        border-radius: 3px;
+        padding: 5px 8px;
+        color: #ffff;
+        top: -35px;
+        right: 40px;
+        width: 70px;
+        font-size: 9px;
+      }
+
+      &:hover {
+        & > div {
+          display: block;
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        &:not(:last-child) {
+          border-bottom: 1px solid #c4c4c4;
+        }
+      }
+
+      td {
+        padding: 20px;
+      }
+    }
+  }
+}
+
+#chart1 {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.vertical-scroll {
+  overflow-y: scroll;
+}
+
+.r {
+  &-8 {
+    border-radius: 8px;
+  }
+
+  &-3 {
+    border-radius: 3px;
+  }
+}
+
+.flex {
+  &-1 {
+    // flex: 0.5;
+    flex: 0;
+  }
+
+  &-2 {
+    flex: 2;
+  }
+
+  &-3 {
+    flex: 3;
+  }
+}
+
+.divider {
+  background: #c4c4c4;
+  border: none;
+  height: 2px;
+  width: 100%;
+
+  &-green {
+    background: #a0ba2c;
+  }
+
+  &-red {
+    background: #e11212;
+  }
+}
+
+.stats-line {
+  width: 100%;
+  height: 7px;
+  background: #ebebeb;
+  position: relative;
+
+  &-container {
+    &:not(:first-child) {
+      margin-top: 30px;
+    }
+  }
+
+  &-dot {
+    position: absolute;
+    height: 13px;
+    width: 13px;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  &-bg {
+    height: 100%;
+  }
+
+  &-user {
+    display: flex;
+  }
+
+  &-name {
+    font-weight: 500;
+    color: #9a9a9a9a;
+  }
+
+  &-score {
+    font-weight: 600;
+  }
+}
+
+.graphic {
+  &-container {
+    display: flex;
+    height: 100%;
+
+    @media screen and (max-width: 900px) {
+      flex-direction: column-reverse;
+    }
+  }
+
+  &-chart {
+    flex: 5;
+  }
+
+  &-list {
+    list-style: none;
+    flex: 0.5;
+
+    @media screen and (max-width: 900px) {
+      display: flex;
+      flex: none;
+      flex-wrap: wrap;
+    }
+
+    li {
+      font-size: 12px;
+      color: #302e2e;
+      position: relative;
+
+      @media screen and (max-width: 900px) {
+        margin: 0.5rem 0 0.5rem 2.5rem !important;
+      }
+    }
+
+    &-color {
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: -25px;
+    }
+  }
+}
+
+#income_chart,
+#express_chart,
+#income_half_hyra,
+#income_half_material {
+  position: relative;
+
+  & > * {
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+
+    rect {
+      fill: none;
+    }
+  }
+}
+
+#orders_table {
+  border: 1px solid #cbcbcb;
+  border-radius: 4px;
+
+  @media screen and (max-width: 750px) {
+    display: flex;
+    border-left: none;
+  }
+}
+
+.orders {
+  &-table {
+    &-row {
+      display: flex;
+
+      @media screen and (max-width: 750px) {
+        flex-direction: column;
+        flex: 1;
+      }
+
+      @media screen and (min-width: 751px) {
+        &:not(:last-child) {
+          border-bottom: 1px solid #cbcbcb;
+        }
+      }
+
+      &-grid {
+        display: grid;
+        grid-template-columns: repeat(8, 12.5%);
+      }
+    }
+
+    &-cell {
+      flex: 1;
+      text-align: center;
+      padding: 6px 0;
+
+      &:not(:first-child) {
+        border-left: 1px solid #cbcbcb;
+        @media screen and (max-width: 750px) {
+          border-top: 1px solid #cbcbcb;
+          border-left: 1px solid #cbcbcb;
+        }
+      }
+    }
+
+    &-title {
+      min-width: 100px;
+      max-width: 120px;
+
+      @media screen and (max-width: 750px) {
+        min-width: auto;
+        max-width: none;
+      }
+
+      &.is-ordered {
+        background: #28badb;
+        color: #fff;
+      }
+
+      &.is-delivered {
+        color: #fff;
+        background: #245571;
+      }
+    }
+  }
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.text {
+  &-right {
+    text-align: right;
+  }
+}
+
+.box-fix {
+  min-height: 360px;
+}
+
+label[for='Jonas Magnusson'] {
+  color: #208bc8;
+}
+
+label[for='André Inglander'] {
+  color: #a0ba2c;
+}
+
+label[for='Dennis Jordell'] {
+  color: #f87f02;
+}
+
+label[for='Stefan Söderborg'] {
+  color: #009688;
+}
+
+label[for='Göran Mikalsen'] {
+  color: #5fb3ce;
+}
+
+label[for='David Sandin'] {
+  color: #d31732;
+}
+
+label[for='Filip Magnusson'] {
+  color: #eecb3f;
+}
+
+.statistic-checkboxes {
+  input {
+    &:checked + label > div {
+      svg {
+        display: block;
+      }
+    }
+  }
+
+  @media screen and (max-width: 700px) {
+    flex-direction: column;
+  }
+}
+
+.checkbox {
+  &-label {
+    position: relative;
+    cursor: pointer;
+    @media screen and (max-width: 700px) {
+      margin-left: 0 !important;
+    }
+  }
+
+  &-box {
+    position: relative;
+    height: 18px;
+    width: 18px;
+    border: 2px solid #208bc8;
+    pointer-events: none;
+    border-radius: 3px;
+
+    svg {
+      display: none;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
+
+.express-block-fix {
+  // @media screen and (min-width: 1851px) {
+  min-height: 588px;
+  // }
+
+  // @media screen and (max-width: 1850px) {
+  //   min-height: 365px;
+  // }
+}
+
+.income-block-fix {
+  // min-height: 587px;
+  height: 100%;
+
+  @media screen and (max-width: 1600px) {
+    min-height: 614px;
+  }
+}
+
+.income-chart-fix {
+  transform: scale(1.5);
+  padding-left: 10px;
+}
+
+.percent-graph {
+  position: absolute;
+  right: 30px;
+  top: 37px;
+  font-weight: 600;
+}
+
+.col {
+  &-23 {
+    width: 23.5%;
+  }
+
+  &-12 {
+    width: 12.5%;
+  }
+
+  &-11 {
+    width: 11.5%;
+  }
+
+  &-3 {
+    width: 3.5%;
+  }
+}
+
+.seller-revenue-order {
+  display: flex;
+  justify-content: space-between;
+
+  @media screen and (max-width: 700px) {
+    flex-direction: column;
+  }
+
+  .order {
+    margin-left: 1.5rem;
+    @media screen and (max-width: 700px) {
+      margin-left: 0;
+      margin-top: 1.5rem;
+    }
+
+    @media screen and (min-width: 1536px) {
+      min-height: 451px;
+    }
+
+    @media screen and (min-width: 1475px) and (max-width: 1535px) {
+      min-height: 475px;
+    }
+
+    @media screen and (max-width: 1475px) {
+      min-height: 498px;
+    }
+
+    @media screen and (max-width: 916px) {
+      min-height: 523px;
+    }
+
+    @media screen and (max-width: 700px) {
+      min-height: 250px;
+    }
+  }
+}
+
+.switch-button {
+  &-checkbox {
+    display: none;
+
+    &:checked + .switch-button-label:before {
+      transform: translateX(100%);
+      transition: transform 300ms;
+
+      @media screen and (max-width: 600px) {
+        transform: translateY(100%);
+      }
+    }
+  }
+
+  &-label {
+    position: relative;
+    display: flex;
+    cursor: pointer;
+    width: 320px;
+
+    @media screen and (max-width: 600px) {
+      display: block;
+      width: auto;
+    }
+
+    &:before {
+      content: '';
+      background: #fff;
+      height: 100%;
+      width: 50%;
+      position: absolute;
+      left: 0;
+      top: 0;
+      border-radius: 10px;
+      transform: translateX(0);
+      transition: transform 300ms;
+
+      @media screen and (max-width: 600px) {
+        height: 50%;
+        width: 100%;
+        transform: translateY(0);
+      }
+    }
+  }
+}
+
+.disabledbutton {
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.show-hide-block-with-animation {
+  transition: all 0.5s ease-out;
+  height: 0px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.date-interval-button {
+  background: #88a4b4;
+  color: #fff;
+  box-shadow: 0 0 5px 0 transparent;
+  border: 1px solid #d1d1d1;
+  text-align: center;
+
+  &:hover {
+    background: #45bbff;
+  }
+}
+
+.show-dateinterval {
+  opacity: 1;
+  height: 160px;
+}
+
+.show-tb-tg {
+  opacity: 1;
+  height: 60px;
+}
+
+.sorting-arrows {
+  display: flex;
+  flex-direction: column;
+}

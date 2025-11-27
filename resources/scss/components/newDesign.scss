@@ -1,0 +1,29 @@
+.form-input-new {
+
+  background: #F7FAFB;
+  /* Pale Green */
+
+  border: 1px solid #DFF8EB;
+  //box-sizing: border-box;
+
+  color: #4A6671 !important;
+
+  border-radius: 0.15rem;
+  display: inline-block;
+  width: 100%;
+  //border: 1px solid rgba(196, 196, 196, 0.6);
+  padding: calc(0.6em - 1px) 1em;
+  box-shadow: 0 0 0 0 transparent;
+  //background-color: #fafafa;
+  position: relative;
+
+  outline: none;
+
+}
+
+.field-name {
+  font-size: 14px;
+  line-height: 22px;
+  color: #4A6671;
+  opacity: 0.6;
+}

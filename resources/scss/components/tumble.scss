@@ -1,0 +1,46 @@
+@import '../utilities/utilities';
+
+.tumble {
+  position: relative;
+  &-trigger {
+    &-select {
+      @extend .form-select;
+      padding-right: 30px;
+    }
+  }
+  &-list {
+    background-color: $faint-weak;
+    border: 1px solid $accent-weak;
+    border-radius: $elem-border-radius;
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    z-index: 9905;
+    top: calc(100% + 2px);
+    left: 50%;
+    max-width: 300px;
+    transform: translateX(-50%);
+    &-full {
+      min-width: 100%;
+      max-width: none;
+    }
+    &-right {
+      right: 0;
+      transform: none;
+      left: auto;
+    }
+  }
+  &-item {
+    white-space: nowrap;
+    padding: 0.6em 0.75em;
+    display: block;
+    text-align: left;
+    &:hover {
+      background-color: $accent-weak;
+    }
+    > i {
+      width: 25px;
+      text-align: center;
+    }
+  }
+}

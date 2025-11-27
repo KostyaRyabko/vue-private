@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'objects' => 'Arbetsplatser',
+    'profile' => 'Profil',
+    'logout' => 'Logga ut',
+    'login' => 'Logga in',
+    'home' => 'Hem',
+    'tool' => 'Hyra',
+    'material' => 'Material',
+    'orders' => 'Ordrar',
+    'clothes' => 'Kläder',
+    'transfers' => 'Transfers',
+    'wishlist' => 'Favoriter',
+    'statistic' => 'Statistik',
+    'liveStats' => 'Lagerstatistik',
+    'sellersStats' => 'Försäljningsstatistik',
+    'about-us' => 'Om oss',
+    'contact-us' => 'Kontakta oss',
+    'account' => 'Konto',
+    'stock' => 'Lager',
+    'customer' => [
+        'customer' => 'Kund',
+        'contacts' => 'Kontakter'
+    ],
+    'search' => 'Vad letar du efter?',
+    'cart' => 'Varukorg',
+    'terms_and_conditions' => 'Allmänna villkor',
+    'loan' => 'Loan',
+    'boxes' => [
+        'category-1' => 'Hyra',
+        'category-2' => 'Infästning',
+        'category-3' => 'Förbrukning och byggmaterial',
+    ],
+    'show_more' => 'Visa mer',
+    'no_results' => 'Inga resultat',
+    'police-report' => 'Polisanmälan',
+    'products' => 'Produkter',
+    'categories' => 'Kategorier',
+    'driver_order' => 'Ruttplanering',
+];

@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'profile' => 'Профиль',
+    'user_name' => 'Имя',
+    'user_info' => 'Информация',
+    'email' => 'Эл.почта',
+    'phone' => 'Телефон',
+    'customer' => 'Компания',
+    'invoice_email' => 'Эл.почта для выставления счетов',
+    'org_id' => 'Организационный номер',
+    'address' => 'Адрес',
+    'zip' => 'Индекс',
+    'city' => 'Город',
+    'primary_contact' => 'Контактное лицо от СОТ',
+    'customer_mail_contact' => 'Эл.почта котактного лица от СОТ',
+    'extra_invoice_email' => 'Альтернативная эл.почта для выставления счетов',
+    'vat' => 'Номер НДС',
+    'old_password' => 'Настоящий пароль',
+    'new_password' => 'Новый пароль',
+    'password_confirmation' => 'Подтвердить новый пароль',
+    'change_password_button' => 'Изменить пароль',
+    'support_message' => 'Сообщение',
+    'email_to_support_button' => 'Отправить',
+    'support' => 'Тех.помощь',
+    'translation_category_import' => 'Импорт перевода',
+    'translation_parameter_import' => 'Импорт перевода параметров в процессе',
+    'comment' => 'Comment',
+    'fakturamail' => 'Fakturering e-postadress'
+];

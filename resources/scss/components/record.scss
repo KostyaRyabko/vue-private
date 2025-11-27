@@ -1,0 +1,44 @@
+@import '../utilities/utilities';
+
+.record {
+  &-item {
+    padding: 1rem;
+    border-radius: 0.2rem;
+    border: 1px solid rgba($faint-strong, 0.5);
+    + .record-item {
+      margin-top: 1rem;
+    }
+    > .row > * + * {
+      margin-top: 0.5rem;
+    }
+    &.checkable {
+      &.is-checked {
+        border-color: $accent-strong;
+        background-color: $accent-weak;
+        color: $accent-strong;
+      }
+    }
+  }
+  &-title {
+    font-size: 0.8rem;
+    color: rgba($base-strong, 0.65);
+  }
+}
+
+.mobile-box-checkout {
+  input {
+    &:checked {
+      & + label {
+        border-color: $accent-strong;
+        background-color: $accent-weak;
+        color: $accent-strong;
+      }
+
+      & + .checkable {
+        border-color: $accent-strong;
+        background-color: $accent-weak;
+        color: $accent-strong;
+      }
+    }
+  }
+}

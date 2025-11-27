@@ -1,0 +1,45 @@
+@import '../utilities/utilities';
+
+%link {
+  color: $secondary;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  &:hover,
+  &:active,
+  &:focus {
+    text-decoration: none;
+    color: $secondary;
+  }
+  @each $name, $color in $strong-colors {
+    &.link-#{$name} {
+      color: $color;
+      &:hover,
+      &:active,
+      &:focus {
+        text-decoration: none;
+        color: $color;
+      }
+    }
+  }
+}
+a:not([class]),
+a:not([class*='button']) {
+  color: $secondary;
+  display: inline-block;
+  position: relative;
+  &,
+  &:hover,
+  &:active,
+  &:focus {
+    text-decoration: none;
+  }
+  &:hover.list-text {
+    color: #fff;
+    text-decoration: underline;
+  }
+  &:hover,
+  &:active {
+    color: darken($secondary, 15%);
+  }
+}

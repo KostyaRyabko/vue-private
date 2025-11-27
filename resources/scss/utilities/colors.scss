@@ -1,0 +1,64 @@
+$primary: #dff8eb;
+$secondary: #4c6671;
+$success: #649e31;
+$danger: #f24a51;
+$light: #f5f8fa;
+
+// Redesign
+$colors: (
+  primary: $primary,
+  secondary: $secondary,
+  success: $success,
+  danger: $danger,
+  light: $light,
+);
+
+// Base
+$base-strong: #333;
+$base-weak: #fff;
+$base-color: #4a6671;
+$base-secondary: #c2cfe0;
+// Faint
+$faint-strong: #c4c4c4;
+$faint-weak: #fafafa;
+// Accent
+$accent-strong: #3681ab;
+$accent-weak: #ecf0f1;
+// Complement
+$complement-strong: #545b7b;
+$complement-weak: #e5e6eb;
+// Info
+$info-strong: #3b76f0;
+$info-weak: #e5f1fc;
+// Success
+$success-strong: $success;
+$success-weak: #ecf6ec;
+// Warning
+$warning-strong: #f9b74b;
+$warning-weak: #fef4e4;
+// Critic
+$critic-strong: $danger;
+$critic-weak: #fde9e9;
+
+$strong-colors: (
+  'base-strong': $base-strong,
+  'base-color': $base-color,
+  'faint-strong': $faint-strong,
+  'accent-strong': $accent-strong,
+  'complement-strong': $complement-strong,
+  'info-strong': $info-strong,
+  'success-strong': $success-strong,
+  'warning-strong': $warning-strong,
+  'critic-strong': $critic-strong,
+);
+
+$weak-colors: (
+  'base-weak': $base-weak,
+  'faint-weak': $faint-weak,
+  'accent-weak': $accent-weak,
+  'complement-weak': $complement-weak,
+  'info-weak': $info-weak,
+  'success-weak': $success-weak,
+  'warning-weak': $warning-weak,
+  'critic-weak': $critic-weak,
+);

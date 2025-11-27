@@ -1,0 +1,83 @@
+version: "3.1"
+
+services:
+  app:
+    platform: linux/arm64/v8
+    container_name: 'cotportal-app'
+    user: '${USERID}:${USERGROUPID}'
+    build:
+      context: './.docker/app'
+      dockerfile: 'Dockerfile'
+      args:
+        USERID: '${USERID}'
+        USERNAME: '${USERNAME}'
+        USERGROUPID: '${USERGROUPID}'
+        USERGROUPNAME: '${USERGROUPNAME}'
+    extra_hosts:
+    - "host.docker.internal:host-gateway"
+    environment:
+    - XDEBUG_CONFIG=mode=develop,debug client_host=host.docker.internal client_port=9003 start_with_request=yes idekey=PHPSTORM discover_client_host=0 connect_timeout_ms=10000
+    - PHP_IDE_CONFIG=serverName=cotbelstroj.docker
+    volumes:
+    - './:/app'
+    - ./.docker/app/php/xdebug.ini:/usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini
+    depends_on:
+    - cotportal-mysql
+    links:
+    - cotportal-mysql
+    restart: on-failure
+    
+  cotportal-nginx:
+    container_name: 'cotportal-nginx'
+    image: nginx
+    links:
+      - app
+    volumes:
+      - './:/app'
+      - './.docker/nginx/conf.d:/etc/nginx/conf.d'
+    ports:
+      - '${APP_PORT:-82}:80'
+    depends_on:
+      - app
+    restart: on-failure
+
+  cotportal-mysql:
+    platform: linux/amd64
+    container_name: 'cotportal-mysql'
+    hostname: cotportal-mysql
+    image: mysql:5.7
+    ports:
+      - '${FORWARD_DB_PORT:-3332}:3306'
+    environment:
+      MYSQL_ROOT_PASSWORD: '${DB_PASSWORD}'
+      MYSQL_DATABASE: '${DB_DATABASE}'
+      MYSQL_USER: '${DB_USERNAME}'
+      MYSQL_PASSWORD: '${DB_PASSWORD}'
+      MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+    command: 'mysqld --sql_mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION" --query_cache_type=1 --query_cache_limit=10485760 --query_cache_size=1048576000'
+    volumes:
+      - './.docker/app/mysql:/var/lib/mysql'
+    healthcheck:
+      test: [ "CMD", "mysqladmin", "ping" ]
+    restart: on-failure
+
+  cotportal-mailhog:
+    platform: linux/amd64
+    container_name: 'cotportal-mailhog'
+    image: 'mailhog/mailhog:latest'
+    ports:
+      - '${FORWARD_MAILHOG_DASHBOARD_PORT:-8025}:8025'
+
+  cotportal-phpmyadmin:
+      platform: linux/arm64/v8
+      image: phpmyadmin
+      restart: on-failure
+      ports:
+          -  '${FORWARD_PMA_PORT:-8080}:80'
+      environment:
+          - PMA_HOST=cotportal-mysql
+          - UPLOAD_LIMIT=2000M
+      depends_on:
+          - cotportal-mysql
+      links:
+          - cotportal-mysql

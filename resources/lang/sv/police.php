@@ -1,0 +1,132 @@
+<?php
+
+return [
+    'cancel_report' => 'Avbryt rapport',
+    'back' => 'Tillbaka',
+    'next' => 'Nästa steg',
+    'yes' => 'Ja',
+    'no' => 'Nej',
+    'phemanufacturer' => 'Ange tillverkare',
+    'phemodel' => 'Ange modell',
+    'pheserial' => 'Ange serienummer',
+    'pheprice' => 'Ange inköpspris',
+    'pheowner' => 'Ange ägare',
+    'own_tools' => 'Egna verktyg',
+    'ending_text_pre' => 'Tack för din anmälan. Hyran på verktygen är nu avställd och en självrisk är debiterad denna arbetsplats i enlighet med våra',
+    'ending_text_link' => 'allmänna villkor.',
+    'ending_text_after' => ' Vi återkommer med underlag för era egna verktyg så snart polisen återkopplat till oss. Normalt tar det 3-5 arbetsdagar.',
+    'ending_text_nocustoms_pre' => 'Tack för din anmälan. Hyran på verktygen är nu avställd och en självrisk är debiterad denna arbetsplats i enlighet med våra',
+    'ending_text_nocustoms_link' => 'allmänna villkor',
+    'ending_text_nocustoms_after' => '.',
+    'ending_text_subs_pre' => 'Varma hälsningar',
+    'ending_text_subs_after' => 'COT-familjen',
+    'select' => 'Välj',
+    'sort_by' => 'Sortera efter',
+    'products' => 'Produkter',
+    'steps' => [
+        0 => 'Steg 1 av 6',
+        1 => 'Steg 2 av 6',
+        2 => 'Steg 3 av 6',
+        3 => 'Steg 4 av 6',
+        4 => 'Steg 5 av 6',
+        5 => 'Steg 6 av 6',
+    ],
+    'steps_titles' => [
+        0 => 'Instruktioner',
+        1 => 'Arbetsplats',
+        2 => 'Välj ett verktyg',
+        3 => 'Överblick',
+        4 => 'Foto',
+        5 => 'Händelsen'
+    ],
+    'instructions' => [
+        'title' => 'Instruktioner',
+        'info' => 'För att skriva av hyran på era stulna verktyg från er arbetsplats behöver vi följande information:',
+        'firstinfo' => 'För att skriva av hyran på era stulna verktyg från er arbetsplats behöver ni fylla i samtliga steg - vi uppskattar att detta tar 2-6 minuter.',
+        'subinfo' => 'För att hantera hela er polisanmälan kommer vi i det sista steget efterfråga ert personnummer då detta krävs på polisens hemsida. Ring er kontaktperson i COT-familjen om det är något ni underar över. ',
+        'pdf' => 'Polisanmälan i PDF',
+        'pictures' => 'Bilder på brottsplatsen. Containerlås eller andra iakttagelser.',
+        'note' =>  'OBS: krav för lås: minst skyddsklass 3'
+    ],
+    'choose_object' => [
+        'title' => 'Börja anmälan:',
+        'info' => 'Välj arbetsplats där inbrott skett:'
+    ],
+    'choose_prodact' => [
+        'title' => 'Välj verktyg som blivit stulna',
+        'choose_all_checkbox' => 'Markera alla',
+        'add_custom' => 'Addera egna verktyg',
+        'add_item' => 'Lägg till',
+        'add_new_custom' => 'Lägg till flera',
+        'qty' => 'Antal'
+    ],
+    'upload_photo' => [
+        'title' => 'Uppladdning av foton',
+        'info' => 'Bifoga bilder från brottsplatsen.',
+        'info_second' => 'Containerlås eller andra iakttagelser.',
+        'choose_photos' => 'Välj foton:',
+        'btn_load' => 'Ladda up',
+        'reason_not_uploaded' => 'Bilder kommer att skickas per mail/sms',
+        'file_upload_text' => [
+            'part_1' => 'Välj en fil',
+            'part_2' => 'eller släpp bilder här för att ladda upp.'
+        ]
+    ],
+    'additional_information' => [
+        'person_number_info' => 'För att vi ska kunna hantera ert ärende och skapa en automatisk anmälan behöver vi fylla i ert personnummer (12 siffror) på polisens hemsida i samband med vår registrering.',
+    ],
+    'no_choosen_tools' => 'Det finns inga pågående hyror på denna arbetsplats.',
+    'close_modal' => [
+        'text' => 'Är du säker?'
+    ],
+    'finish' => [
+        'title' => 'Klar'
+    ],
+    'insurance' => [
+        'reporter' => 'Anmälare - du som gör anmälan',
+        'person' => 'Man',
+        'date' => 'Datum',
+        'personnummer' => 'Personnummer',
+        'firstname' => 'Förnamn',
+        'lastname' => 'Efternamn',
+        'email' => 'E-post',
+        'phone' => 'Telefon',
+        'descevent' => 'Beskriv händelsen',
+        'elseperson' => 'Finns det fler målsägande förutom ni och COT Sverige som blivit drabbade av inbrottet?',
+        'yes' => 'Ja',
+        'no' => 'Nej',
+        'company' => 'Vilket/vilka företag: Skriv nedan företagsnamn (Detta leder till att de kan tilläggsanmäla sin förlust i denna polisanmälan)',
+        'yourmessage' => 'Vad vill du anmäla',
+        'selectchoice' => 'Välj det alternativ du vill',
+        'contbreak' => 'Inbrott i en verktygscontainer på en byggarbetsplats',
+        'autobreak' => 'Inbrott i en bil på en byggarbetsplats',
+        'stealauto' => 'Inbrott i en bil utanför en byggarbetsplats',
+        'officebreak' => 'Inbrott på ett kontor',
+        'anotheroption' => 'Annat alternativ',
+        'whappened' => 'Vad är det som har hänt?',
+        'descwhappened' => 'Beskriv vad som hände.',
+        'stepsaftersteal' => 'Finns det några spår efter den som har begått brottet?',
+        'unnecessary' => '(frivilligt)',
+        'smthvisual' => 'Till exempel skoavtryck, fingeravtryck eller något föremål som lämnat kvar.',
+        'aboutthiefquestio' => 'Vet du något om gärningsmannen?',
+        'aboutthieftext' => 'Om du sett gärningsmannen kan du ange kännetecken som till exempel längd, kläder och hårfärg. Lämna inga känsliga upp; personnummer här. Vi kontaktar dig om vi behöver veta mer',
+        'wherewhen' => 'När och var',
+        'period' => 'Mellan vilka tidpunkter uppskattar du att brottet inträffade?',
+        'fromdate' => 'Från datum',
+        'time' => 'Klockslag',
+        'todate' => 'Till datum',
+        'camerathere' => 'Är platsen kameraövervakad?',
+        'notsure' => 'Osäker',
+        'chose' => 'Välj...',
+        'witnesses' => 'Vittnen',
+        'anysawthis' => 'Såg eller hörde någon annan person hur brottet gick till?',
+        'anysawthis_part_two' => 'Personen måste ha sett eller hört det som hände.',
+        'impinfo' => 'Har någon annan person viktig information om brottet?',
+        'impinfo_part_two' => 'Till exempel information som kan leda oss till gärningsmannen.',
+        'locktype' => 'Typ av lås:',
+        'choose_date' => 'Välj datum',
+        'send' => 'Skicka anmälan',
+        'datesample' => 'ÅÅÅÅMMDDXXXX',
+        'other' => 'Annat'
+    ]
+];

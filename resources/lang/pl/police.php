@@ -1,0 +1,132 @@
+<?php
+
+return [
+    'cancel_report' => 'Anuluj raport',
+    'back' => 'Wróć',
+    'next' => 'Dalej',
+    'yes' => 'Tak',
+    'no' => 'Nie',
+    'phemanufacturer' => 'Wpisz producenta',
+    'phemodel' => 'Wpisz model',
+    'pheserial' => 'Wpisz numer seryjny',
+    'pheprice' => 'Wpisz cenę zakupu',
+    'pheowner' => 'Wpisz właściciela',
+    'own_tools' => 'Narzędzia własne',
+    'ending_text_pre' => 'Dziękujemy za rejestrację. Koszt wypożyczenia narzędzi został teraz anulowany, a faktura z kwotą udziału własnego w ubezpieczeniu zostanie wystawiona za ten przedmiot zgodnie z ogólnymi ',
+    'ending_text_link' => 'warunkami umowy.',
+    'ending_text_after' => ' Wyślemy Ci raport policyjny wraz z formularzem z Twoimi narzędziami, gdy tylko otrzymamy go od policji. Zwykle trwa to 3-5 dni roboczych.',
+    'ending_text_nocustoms_pre' => 'Dziękujemy za rejestrację. Koszt wypożyczenia narzędzi został teraz anulowany, a faktura z kwotą udziału własnego w ubezpieczeniu zostanie wystawiona za ten przedmiot zgodnie z ogólnymi ',
+    'ending_text_nocustoms_link' => 'warunkami umowy',
+    'ending_text_nocustoms_after' => '.',
+    'ending_text_subs_pre' => 'Z poważaniem',
+    'ending_text_subs_after' => 'COT Team',
+    'select' => 'Wybierz',
+    'sort_by' => 'Sortuj według',
+    'products' => 'Produkty',
+    'steps' => [
+        0 => 'Krok 1 z 6',
+        1 => 'Krok 2 z 6',
+        2 => 'Krok 3 z 6',
+        3 => 'Krok 4 z 6',
+        4 => 'Krok 5 z 6',
+        5 => 'Krok 6 z 6',
+    ],
+    'steps_titles' => [
+        0 => 'Instrukcje',
+        1 => 'Miejsce pracy',
+        2 => 'Wybierz narzędzia',
+        3 => 'Przegląd',
+        4 => 'Zdjęcie',
+        5 => 'Incydent'
+    ],
+    'instructions' => [
+        'title' => 'Instrukcje',
+        'firstinfo' => 'Aby odpisać czynsz od skradzionych z miejsca pracy narzędzi, należy wykonać wszystkie kroki - szacujemy, że zajmie to od 2 do 6 minut.',
+        'subinfo' => 'W celu zarządzania całym raportem policyjnym, w ostatnim kroku poprosimy o Twój numer identyfikacyjny, ponieważ jest on wymagany na stronie internetowej policji. W razie jakichkolwiek pytań zadzwoń do swojej osoby kontaktowej w rodzinie COT. ',
+        'info' => 'Aby umorzyć opłate za wynajem narzędzi które zostały skradzione z miejsca pracy, potrzebujemy następujących informacji:',
+        'pdf' => 'Zgłoszenie na policje w formie pliku PDF',
+        'pictures' => 'Zdjęcia z miejsca przestępstwa. Zameki kontenera lub inne obserwacje.',
+        'note' =>  'UWAGA: wymagania dla zamka: 3 klasa zabezpieczenia'
+    ],
+    'choose_object' => [
+        'title' => 'Rozpocznij zgłoszenie',
+        'info' => 'Wybierz miejsce pracy, w którym doszło do włamania:'
+    ],
+    'choose_prodact' => [
+        'title' => 'Wybierz narzędzia, które zostały skradzione',
+        'choose_all_checkbox' => 'Zaznacz wszystkie',
+        'add_custom' => 'Dodaj własne narzędzie',
+        'add_item' => 'Dodaj',
+        'add_new_custom' => 'Dodaj więcej',
+        'qty' => 'Ilość'
+    ],
+    'upload_photo' => [
+        'title' => 'Prześlij zdjęcie',
+        'info' => 'Dołącz zdjęcia z miejsca zbrodni.',
+        'choose_photos' => 'Wybierz zdjecie:',
+        'info_second' => 'Zamki kontenerowe lub inne obserwacje.',
+        'btn_load' => 'Załaduj',
+        'reason_not_uploaded' => 'Zdjęcia zostaną wysłane e-mailem/sms',
+        'file_upload_text' => [
+            'part_1' => 'Wybierz plik',
+            'part_2' => 'lub wybierz zdjęcia tutaj, aby przesłać.'
+        ]
+    ],
+    'additional_information' => [
+        'person_number_info' => 'Abyśmy mogli zająć się Twoją sprawą i stworzyć automatyczny raport, musimy w związku z naszą rejestracją podać na stronie policji Twój numer PESEL (12 cyfr).',
+    ],
+    'no_choosen_tools' => 'W tym miejscu pracy nie ma bieżących wypożyczeń',
+    'insurance' => [
+        'reporter' => 'Zgłoszeniodawca- osoba która robi zgłoszenie ',
+        'person' => 'Mężczyzna',
+        'date' => 'Data',
+        'personnummer' => 'Osobisty numer identyfikacyjny',
+        'firstname' => 'Imię',
+        'lastname' => 'Nazwisko',
+        'email' => 'E-mail',
+        'phone' => 'Nr.telefonu',
+        'descevent' => 'Opisz zdarzenie',
+        'elseperson' => 'Czy oprócz ciebie i COT Sweden ktoś jeszcze został ofiarą włamania?',
+        'yes' => 'Tak',
+        'no' => 'Nie',
+        'company' => 'Która/które firmy :Napisz poniżej nazwe  firmy ( To po to aby mogli dodatkowo zgłosić swoją stratę w tym raporcie policyjnym)',
+        'yourmessage' => 'Co chcesz zgłosić',
+        'selectchoice' => 'Wybierz żądaną przez Ciebie opcję',
+        'contbreak' => 'Włamanie do kontenera narzędziowego na budowie',
+        'autobreak' => 'Włamanie do samochodu na budowie',
+        'stealauto' => 'Włamanie do samochodu poza placem budowy',
+        'officebreak' => 'Włamanie do biura',
+        'anotheroption' => 'Inna opcja',
+        'whappened' => 'Co się stało?',
+        'descwhappened' => 'Opisz, co się stało.',
+        'stepsaftersteal' => 'Czy są jakieś ślady osoby, która popełniła zbrodnię?',
+        'unnecessary' => '(opcjonalnie)',
+        'smthvisual' => 'Na przykład odciski butów, odciski palców lub pozostawione przedmioty.',
+        'aboutthiefquestio' => 'Czy wiesz coś o sprawcy?',
+        'aboutthieftext' => 'Jeśli widziałeś sprawcę, możesz wpisać cechy, takie jak wzrost, ubranie i kolor włosów. Nie zostawiaj informacji osobistych-osobisty numer identyfikacyjny  tutaj. Skontaktujemy się z Tobą, jeśli będziemy musieli dowiedzieć się więcej.',
+        'wherewhen' => 'Kiedy i gdzie',
+        'period' => 'W jakim czasie, według ciebie, doszło do przestępstwa?',
+        'fromdate' => 'Od- data',
+        'time' => 'W jakim czasie',
+        'todate' => 'Do -data',
+        'camerathere' => 'Czy miejsce jest monitorowane przez kamery?',
+        'notsure' => 'Nie jestem pewny',
+        'chose' => 'Wybierz...',
+        'witnesses' => 'Świadkowie',
+        'anysawthis' => 'Czy jakaś inna osoba widziała lub słyszała jak doszło do przestępstwa?',
+        'anysawthis_part_two' => 'Osoba musiała widzieć lub słyszeć, co się stało.',
+        'impinfo' => 'Czy jakaś inna osoba ma jeszcze ważne informacje na temat zbrodni?',
+        'impinfo_part_two' => 'Na przykład informacje, które mogą nas naprowadzić na sprawcę.',
+        'locktype' => 'Rodzaj zamka / kłódki',
+        'choose_date' => 'Wybierz datę',
+        'send' => 'Wyślij zgłoszenie',
+        'datesample' => 'RRRRMMDDXXXX',
+        'other' => 'Inne'
+    ],
+    'close_modal' => [
+        'text' => 'Jesteś pewny?'
+    ],
+    'finish' => [
+        'title' => 'Zgłoszenie jest gotowe'
+    ]
+];

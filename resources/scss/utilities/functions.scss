@@ -1,0 +1,5 @@
+@import 'breakpoints';
+
+@function getBreakpoint($breakpoint) {
+  @return map-get($breakpoints, $breakpoint);
+}

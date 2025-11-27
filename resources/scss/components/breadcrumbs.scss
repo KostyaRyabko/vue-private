@@ -1,0 +1,23 @@
+@import '../utilities/utilities';
+
+.breadcrumbs {
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    li {
+      display: inline-block;
+      i {
+        display: inline-block;
+        padding: 0 5px;
+        font-size: 0.75rem;
+      }
+      a {
+        font-weight: 600;
+      }
+      span {
+        color: $faint-strong;
+      }
+    }
+  }
+}

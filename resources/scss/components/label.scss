@@ -1,0 +1,51 @@
+@import '../utilities/utilities';
+
+.label {
+  @extend .fz-small;
+  font-weight: 600;
+  border-radius: $elem-border-radius;
+  padding: 0.3em 0.8em;
+  display: inline-block;
+  text-transform: uppercase;
+  text-align: center;
+  @each $name, $color in $strong-colors {
+    &.is-#{$name} {
+      color: $color;
+      background-color: rgba($color, 0.25);
+      &.is-filled {
+        color: $base-weak;
+        background-color: $color;
+      }
+    }
+  }
+  @each $name, $color in $colors {
+    &.is-#{$name} {
+      color: $color;
+      background-color: rgba($color, 0.25);
+      &.is-filled {
+        color: $base-weak;
+        background-color: $color;
+      }
+    }
+  }
+  &.is-large {
+    @extend .fz-large;
+  }
+  &.is-none {
+    background-color: $accent-weak;
+    color: $accent-strong;
+  }
+  &.is-new {
+    background-color: $complement-weak;
+    color: $complement-strong;
+  }
+  &.is-sent {
+    background-color: $success-weak;
+    color: $success-strong;
+  }
+}
+
+.filter--label-checkbox {
+  display: flex;
+  justify-content: space-between;
+}

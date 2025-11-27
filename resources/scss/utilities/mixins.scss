@@ -1,0 +1,83 @@
+@use 'sass:map';
+
+@import 'variables';
+@import 'functions';
+@import '~bootstrap/scss/mixins/breakpoints';
+
+@mixin media($media) {
+  @if $media==sm {
+    @media only screen and (min-width: getBreakpoint('sm')) {
+      @content;
+    }
+  } @else if $media==md {
+    @media only screen and (min-width: getBreakpoint('md')) {
+      @content;
+    }
+  } @else if $media==lg {
+    @media only screen and (min-width: getBreakpoint('lg')) {
+      @content;
+    }
+  } @else if $media==xl {
+    @media only screen and (min-width: getBreakpoint('xl')) {
+      @content;
+    }
+  } @else if $media==xxl {
+    @media only screen and (min-width: getBreakpoint('xxl')) {
+      @content;
+    }
+  } @else if $media==xxxl {
+    @media only screen and (min-width: getBreakpoint('xxxl')) {
+      @content;
+    }
+  } @else {
+    @media only screen and (min-width: $media) {
+      @content;
+    }
+  }
+}
+
+@mixin cross($type) {
+  @if $type==ie {
+    @media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+      @content;
+    }
+  } @else if $type==edge {
+    @supports (-ms-ime-align: auto) {
+      @content;
+    }
+  }
+}
+
+@mixin scrollbars($size, $foreground-color, $background-color: mix($foreground-color, white, 50%)) {
+  ::-webkit-scrollbar {
+    width: $size;
+    height: $size;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: $foreground-color;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: $background-color;
+  }
+
+  body {
+    scrollbar-face-color: $foreground-color;
+    scrollbar-track-color: $background-color;
+  }
+}
+
+@mixin has-shadow() {
+  box-shadow: 1px 1px 12px rgba(map.get($colors, secondary), 0.25);
+}
+
+@mixin has-shadow-bottom() {
+  box-shadow: 1px 12px 12px rgba($base-strong, 0.15);
+}
+
+@mixin list-item-space($direction, $space) {
+  &:not(:first-child) {
+    margin-#{$direction}: $space;
+  }
+}

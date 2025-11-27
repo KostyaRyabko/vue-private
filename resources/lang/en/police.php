@@ -1,0 +1,132 @@
+<?php
+
+return [
+    'cancel_report' => 'Cancel report',
+    'back' => 'back',
+    'next' => 'Next step',
+    'yes' => 'Yes',
+    'no' => 'No',
+    'phemanufacturer' => 'Enter manufacturer',
+    'phemodel' => 'Enter model',
+    'pheserial' => 'Enter serial number',
+    'pheprice' => 'Enter purchase price',
+    'pheowner' => 'Enter owner',
+    'own_tools' => 'Own tools',
+    'ending_text_pre' => 'Thank you for your registration. The rental cost is cancelled and a deductible in accordance with our',
+    'ending_text_link' => 'general conditions',
+    'ending_text_after' => ' has been added to your site. We will get back to you with the the police report regarding your own tools as soon as we get it. Normally it takes 3-5 working days',
+    'ending_text_nocustoms_pre' => 'Thank you for your registration. The rental cost is cancelled and a deductible in accordance with our',
+    'ending_text_nocustoms_link' => 'general conditions',
+    'ending_text_nocustoms_after' => ' has been added to your site.',
+    'ending_text_subs_pre' => 'Kindly Regards',
+    'ending_text_subs_after' => 'The COT Family',
+    'select' => 'Select',
+    'sort_by' => 'Sort by',
+    'products' => 'Products',
+    'steps' => [
+        0 => 'Step 1 of 6',
+        1 => 'Step 2 of 6',
+        2 => 'Step 3 of 6',
+        3 => 'Step 4 of 6',
+        4 => 'Step 5 of 6',
+        5 => 'Step 6 of 6',
+    ],
+    'steps_titles' => [
+        0 => 'Instructions',
+        1 => 'Site',
+        2 => 'Choose a tools',
+        3 => 'Overview',
+        4 => 'Photo',
+        5 => 'Incident'
+    ],
+    'instructions' => [
+        'title' => 'Instructions',
+        'info' => 'To be able to cancel the rental cost of your stolen tools from your construction site we need the following information:',
+        'firstinfo' => 'In order to write off the rent on your stolen tools from your site, you need to complete all the steps - we estimate that this will take 2-6 minutes.',
+        'subinfo' => 'In order to handle your entire police report, we will ask for your social security number in the last step as this is required on the police website. Call your contact person in the COT family if you have any questions. ',
+        'pdf' => 'Police report in PDF',
+        'pictures' => 'Pictures from the crime scene: Container, lock or other observations.',
+        'note' =>  'OBS: requiments for a lock: 3 protection class.'
+    ],
+    'choose_object' => [
+        'title' => 'Start registration:',
+        'info' => 'Choose the construction site where the burglary have occured.'
+    ],
+    'choose_prodact' => [
+        'title' => 'Choose tools which have been stolen',
+        'choose_all_checkbox' => 'Choose all',
+        'add_custom' => 'Add your own tools',
+        'add_item' => 'Add',
+        'add_new_custom' => 'Add more',
+        'qty' => 'Qty'
+    ],
+    'upload_photo' => [
+        'title' => 'Photo upload',
+        'info' => 'Attach pictures from the crime scene: ',
+        'info_second' => 'Container, lock or other observations.',
+        'choose_photos' => 'Choose photos:',
+        'btn_load' => 'Upload',
+        'reason_not_uploaded' => 'Photos will be sent by email/sms',
+        'file_upload_text' => [
+            'part_1' => 'Choose file',
+            'part_2' => 'or drag it here.'
+        ]
+    ],
+    'additional_information' => [
+        'person_number_info' => 'To be able to handle your case and create an automatic police report we need your personal number (12 digits) for the police website',
+    ],
+    'no_choosen_tools' => 'There are no ongoing rents at this site.',
+    'insurance' => [
+        'reporter' => 'Notifier - you who make the report',
+        'person' => 'Man',
+        'date' => 'Date',
+        'personnummer' => 'Personal Number',
+        'firstname' => 'First Name',
+        'lastname' => 'Last Name',
+        'email' => 'Email',
+        'phone' => 'Telephone Number',
+        'descevent' => 'Describe the event',
+        'elseperson' => 'Are there more plaintiffs besides you and COT Sweden who have been affected by the burglary?',
+        'yes' => 'Yes',
+        'no' => 'No',
+        'company' => 'Which company(s): Write below company name (This means that they can report their loss in this police report)',
+        'yourmessage' => 'What do you want to report',
+        'selectchoice' => 'Select the option you want',
+        'contbreak' => 'Burglary of a tool container at a construction site',
+        'autobreak' => 'Burglary of a car at a construction site',
+        'stealauto' => 'Burglary of a car outside a construction site',
+        'officebreak' => 'Burglary of an office',
+        'anotheroption' => 'Other option',
+        'whappened' => 'What has happened?',
+        'descwhappened' => 'Describe what happened.',
+        'stepsaftersteal' => 'Is there any trace of the person who committed the crime?',
+        'unnecessary' => '(optional)',
+        'smthvisual' => 'For example, shoe prints, fingerprints or any object left behind.',
+        'aboutthiefquestio' => 'Do you know anything about the perpetrator?',
+        'aboutthieftext' => 'If you have seen the perpetrator, you can specify characteristics such as height, clothes and hair color. Don\'t leave any sensitive ones up; social security number here. We will contact you if we need to know more',
+        'wherewhen' => 'When and where',
+        'period' => 'Between what times do you estimate that the crime occurred?',
+        'fromdate' => 'From date',
+        'time' => 'Time',
+        'todate' => 'To date',
+        'camerathere' => 'Is the location camera monitored?',
+        'notsure' => 'Uncertain',
+        'chose' => 'Select...',
+        'witnesses' => 'Witnesses',
+        'anysawthis' => 'Did any other person see or hear how the crime happened?',
+        'anysawthis_part_two' => 'The person must have seen or heard what happened.',
+        'impinfo' => 'Does any other person have important information about the crime?',
+        'impinfo_part_two' => 'For example, information that can lead us to the offender.',
+        'choose_date' => 'Choose date',
+        'send' => 'Send',
+        'locktype' => 'Type of lock:',
+        'datesample' => 'YYYYDDMMXXXX',
+        'other' => 'Other'
+    ],
+    'close_modal' => [
+        'text' => 'Are you sure?'
+    ],
+    'finish' => [
+        'title' => 'Done'
+    ]
+];

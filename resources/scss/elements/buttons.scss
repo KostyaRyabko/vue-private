@@ -1,0 +1,79 @@
+.cot-button {
+  padding: 8px 24px;
+  height: 40px;
+
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #4A6671;
+
+  background: #DFF8EB;
+  box-shadow: 0px 4px 10px rgba(112, 144, 176, 0.1);
+  border-radius: 10px;
+  border: none;
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  i.fas {
+    color: #4A6671;
+    transition: rotate .5s;
+    margin-left: 20px;
+    position: relative;
+    top: -3px;
+
+    &:before {
+      line-height: 14px;
+      height: 20px;
+      display: block;
+      top: -7px;
+    }
+  }
+
+  &.active {
+    i.fas {
+      rotate: 180deg;
+    }
+  }
+
+  &.gray {
+    color: #0C1D24;
+    font-weight: 700;
+    background: #F5F8FA;
+  }
+
+  &.gray_dark {
+    background-color: #4A6671;
+    color: #fff;
+  }
+
+  &.transparent {
+    background: none;
+    color: #415963;
+    box-shadow: none;
+  }
+}
+.cot-button-mobile {
+  @media (max-width: 768px) {
+    width: 45%;
+  }
+}
+.scroll-to-top {
+  position: fixed;
+  display: flex;
+  right: 5%;
+  bottom: 20%;
+  background: #4a6671 !important;
+  border-radius: 50px !important;
+  opacity: 1;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  z-index: 101;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}

@@ -1,0 +1,132 @@
+@import '../utilities/utilities';
+
+.table {
+  font-size: 0.9rem;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #CEDADE;
+  th {
+    &:focus {
+      outline: none;
+    }
+    &.sorter-false {
+      background-image: none !important;
+    }
+  }
+  th,
+  td {
+    border-bottom: 1px solid #CEDADE;
+  }
+  tr:nth-last-child(1) > td {
+    border: none;
+  }
+  th,
+  thead td {
+    font-weight: 700;
+    background-color: $headerBackground;
+    @include headerText;
+    padding: $overallPadding;
+  }
+
+  tbody td,
+  tfoot th,
+  tfoot td {
+    padding: $overallPadding;
+    vertical-align: middle;
+  }
+
+  &.mobile-view {
+    thead {
+      tr {
+        display: none;
+      }
+    }
+    tbody {
+      tr {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        border: 1px solid $faint-strong;
+        border-radius: $box-border-radius;
+        + tr {
+          margin-top: 20px;
+        }
+      }
+      td {
+        width: 100%;
+        flex: 1 1 100%;
+        &[data-title] {
+          position: relative;
+          &::before {
+            content: attr(data-title);
+            display: inline-block;
+            width: 100%;
+            font-size: 0.8rem;
+            color: $faint-strong;
+          }
+        }
+
+        padding: 0.3rem 0.65rem;
+        &.td-last {
+          text-align: left;
+          a {
+            width: 32px;
+            height: 32px;
+            background-color: $accent-weak;
+            border-radius: $elem-border-radius;
+            text-align: center;
+            line-height: 32px;
+          }
+        }
+        &.col-mobile {
+          &-6 {
+            max-width: 50%;
+            flex: 1 1 50%;
+          }
+        }
+      }
+    }
+  }
+}
+.product-files {
+  border: none;
+  border-collapse: collapse;
+  tr {
+    border-bottom: 1px solid rgba(76, 102, 113, 0.15);
+  }
+}
+
+.tablesorter {
+  /*&-cot {
+    width: 100%;
+    th {
+      font-weight: 500;
+      background: $faint-weak;
+      &:focus {
+        outline: none;
+      }
+    }
+    tr {
+      border: 1px solid rgba($faint-strong, 0.6);
+    }
+    th,
+    td {
+      padding: 0.5rem 1rem;
+      font-size: 0.9rem;
+    }
+  }*/
+}
+.custom-column {
+  a {
+    border-radius: 6px;
+    background: $primary;
+    width: 100%;
+    padding: 4px 8px;
+  }
+}
+.thead-table {
+  height: 50px;
+}

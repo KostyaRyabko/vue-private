@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'profile' => 'Profile',
+    'user_name' => 'Name',
+    'user_info' => 'User Info',
+    'email' => 'Email',
+    'phone' => 'Phone',
+    'customer' => 'Customer',
+    'invoice_email' => 'Invoice Email',
+    'org_id' => 'Org.number',
+    'address' => 'Address',
+    'zip' => 'Postal code',
+    'city' => 'City',
+    'primary_contact' => 'Contact',
+    'customer_mail_contact' => 'Customer Mail Contact',
+    'extra_invoice_email' => 'Extra Invoice Email',
+    'vat' => 'Vat',
+    'old_password' => 'Old Password',
+    'new_password' => 'New Password',
+    'password_confirmation' => 'Confirm Password',
+    'change_password_button' => 'Change password',
+    'support_message' => 'Message',
+    'email_to_support_button' => 'Submit',
+    'support' => 'Support',
+    'translation_category_import' => 'Import category translations',
+    'translation_parameter_import' => 'Importing parameter translations',
+    'comment' => 'Comment',
+    'fakturamail' => 'Fakturering e-postadress'
+];

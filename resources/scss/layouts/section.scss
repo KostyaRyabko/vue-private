@@ -1,0 +1,14 @@
+@use 'sass:map';
+@import '../utilities/utilities';
+
+.section {
+  padding: 3rem 0;
+
+  @include media(md) {
+    padding: 4rem 0;
+  }
+
+  @include media(lg) {
+    padding: 5rem 0;
+  }
+}

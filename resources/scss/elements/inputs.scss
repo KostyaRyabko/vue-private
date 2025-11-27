@@ -1,0 +1,31 @@
+.cot-input {
+  box-sizing: border-box;
+  padding: 8px 16px;
+
+  height: 40px;
+  width: 100%;
+
+  border: 1px solid #CEDADE;
+  border-radius: 4px;
+
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: #424242;
+
+  &.search-input {
+    background: url("/assets/images/filter-search-arrow.svg") no-repeat 18px center #fff;
+    padding-left: 44px;
+  }
+
+  &:focus {
+    outline: 2px solid #DFF8EB;
+    border-color: #DFF8EB;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .cot-input {
+    padding: 8px;
+  }
+}

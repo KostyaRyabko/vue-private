@@ -1,0 +1,70 @@
+.cot-vue-pagination {
+  ul.pagination-container {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    li {
+      display: inline-block;
+    }
+    .paginate-buttons{
+      display: inline-block;
+      padding: 6px 11px;
+      background-color: transparent;
+      border: 1px solid #CEDADE;
+      color: #4c6671;
+      font-size: 16px;
+
+      &.active-page {
+        background-color: $primary;
+        color: $base-color;
+        &:hover {
+          background-color: $primary
+        }
+      }
+    }
+    .disabled-page {
+      background-color: $primary;
+      color: $base-color;
+      &:hover {
+        background-color: $primary
+      }
+      pointer-events: none;
+    }
+
+    .ending-breakpoint-button {
+      pointer-events: none;
+    }
+
+    .back-button {
+      border-radius: 6px 0 0 6px;
+    }
+
+    .back-button,
+    .next-button {
+      width: 30px;
+      text-indent: -9999px;
+      position: relative;
+
+      &:before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        transform: rotate(90deg);
+        background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAxOSAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9Imljb24vYXJyb3cgZG93bi9maWxsZWQiPgo8cGF0aCBpZD0iVmVjdG9yIiBkPSJNNC4zMTcxMiA2LjU0NDkySDE0LjIzMDJDMTQuOTE2IDYuNTQ0OTIgMTUuMjU4OSA3LjM3OTM2IDE0Ljc3MzQgNy44NjgzN0w5LjgxODgyIDEyLjg2MzNDOS41MTgzMSAxMy4xNjYxIDkuMDI5MDEgMTMuMTY2MSA4LjcyODUgMTIuODYzM0wzLjc3Mzg4IDcuODY4MzdDMy4yODg0NCA3LjM3OTM2IDMuNjMxMzMgNi41NDQ5MiA0LjMxNzEyIDYuNTQ0OTJaIiBmaWxsPSIjNEE2NjcxIi8+CjwvZz4KPC9zdmc+Cg==) center center no-repeat;
+      }
+    }
+
+    .next-button {
+      border-radius: 0px 6px 6px 0px;
+
+      &:before {
+        transform: rotate(270deg);
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+@import '../utilities/utilities';
+
+// Text sizes
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  color: $base-color;
+}
+
+h1,
+.h1 {
+  font-size: 2.625rem;
+}
+
+h2,
+.h2 {
+  font-size: 2.125rem;
+}
+
+h3,
+.h3 {
+  font-size: 1.875rem;
+}
+
+h4,
+.h4 {
+  font-size: 1.625rem;
+}
+
+h5,
+.h5 {
+  font-size: 1.25rem;
+}
+
+h6,
+.h6 {
+  font-size: 1rem;
+}
+
+.fz-extra-small {
+  font-size: 0.625rem;
+}
+
+.fz-small {
+  font-size: 0.85rem;
+}
+
+.fz-normal {
+  font-size: 1rem;
+}
+
+.fz-medium {
+  font-size: 1.125rem;
+}
+
+.fz-large {
+  font-size: 1.25rem;
+}
+
+.fz-extra-large {
+  font-size: 1.35rem;
+}
+
+.fw-normal {
+  font-weight: 400;
+}
+
+.fw-medium {
+  font-weight: 500;
+}
+
+.fw-bold {
+  font-weight: 600;
+}
+
+.fw-700 {
+  font-weight: 700;
+}
+
+.fw-800 {
+  font-weight: 800;
+}
+
+.fw-900 {
+  font-weight: 900;
+}
+
+.td-through {
+  text-decoration: line-through;
+}
+
+.lh-1 {
+  line-height: 1;
+}
+
+// Text colors
+@each $name, $color in $strong-colors {
+  .text-color-#{$name} {
+    color: $color !important;
+  }
+  .background-color-#{$name} {
+    background-color: $color !important;
+  }
+}
+
+@each $name, $color in $weak-colors {
+  .text-color-#{$name} {
+    color: $color !important;
+  }
+  .background-color-#{$name} {
+    background-color: $color !important;
+  }
+}
+
+@each $name, $color in $colors {
+  .text-color-#{$name} {
+    color: $color !important;
+  }
+  .text-color-#{$name}-60 {
+    color: rgba($color, 0.6) !important;
+  }
+  .background-color-#{$name} {
+    background-color: $color !important;
+  }
+}
+
+ul {
+  &.list-none {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+strong {
+  font-weight: 600;
+}
+
+.underline {
+  text-decoration: underline;
+}

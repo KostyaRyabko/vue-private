@@ -1,0 +1,310 @@
+@import '../utilities/colors';
+
+$theme: tablesorter-cot;
+
+$headerBackground: #f5f8fa;
+$headerTextColor: $base-strong;
+
+$bodyBackground: #fff;
+$bodyTextColor: #000;
+
+$headerAsc: darken(adjust-hue($headerBackground, 5), 10%);
+$headerDesc: lighten(adjust-hue($headerBackground, -5), 10%);
+
+$captionBackground: #fff;
+$errorBackground: #e6bf99;
+
+$filterCellBackground: #eee;
+$filterElementTextColor: #333;
+$filterElementBkgd: #fff;
+$filterElementBorder: 1px solid #bbb;
+$filterTransitionTime: 0.1s;
+$filterRowHiddenHeight: 4px;
+
+$overallPadding: 0.65rem 1rem;
+$headerPadding: 0.5rem 1.5rem 0.5rem 1rem;
+
+$processingIcon: url('data:image/gif;base64,R0lGODlhFAAUAKEAAO7u7lpaWgAAAAAAACH/C05FVFNDQVBFMi4wAwEAAAAh+QQBCgACACwAAAAAFAAUAAACQZRvoIDtu1wLQUAlqKTVxqwhXIiBnDg6Y4eyx4lKW5XK7wrLeK3vbq8J2W4T4e1nMhpWrZCTt3xKZ8kgsggdJmUFACH5BAEKAAIALAcAAAALAAcAAAIUVB6ii7jajgCAuUmtovxtXnmdUAAAIfkEAQoAAgAsDQACAAcACwAAAhRUIpmHy/3gUVQAQO9NetuugCFWAAAh+QQBCgACACwNAAcABwALAAACE5QVcZjKbVo6ck2AF95m5/6BSwEAIfkEAQoAAgAsBwANAAsABwAAAhOUH3kr6QaAcSrGWe1VQl+mMUIBACH5BAEKAAIALAIADQALAAcAAAIUlICmh7ncTAgqijkruDiv7n2YUAAAIfkEAQoAAgAsAAAHAAcACwAAAhQUIGmHyedehIoqFXLKfPOAaZdWAAAh+QQFCgACACwAAAIABwALAAACFJQFcJiXb15zLYRl7cla8OtlGGgUADs=');
+
+@mixin allRows {
+  background-color: $bodyBackground;
+  color: $bodyTextColor;
+}
+@mixin evenRows {
+  background-color: lighten($headerBackground, 40%);
+  color: $bodyTextColor;
+}
+@mixin oddRows {
+  background-color: lighten($headerBackground, 20%);
+}
+
+@mixin oddHovered {
+  background-color: desaturate($headerBackground, 60%);
+  color: $bodyTextColor;
+}
+@mixin evenHovered {
+  background-color: lighten(desaturate($headerBackground, 60%), 10%);
+  color: $bodyTextColor;
+}
+
+$primaryOdd: adjust-hue($headerBackground, 10);
+$primaryEven: lighten($primaryOdd, 10%);
+$secondaryOdd: $primaryEven;
+$secondaryEven: lighten($primaryEven, 5%);
+$tertiaryOdd: $secondaryEven;
+$tertiaryEven: lighten($secondaryEven, 5%);
+
+@mixin filterWidgetTransition {
+  -webkit-transition: line-height $filterTransitionTime ease;
+  -moz-transition: line-height $filterTransitionTime ease;
+  -o-transition: line-height $filterTransitionTime ease;
+  transition: line-height $filterTransitionTime ease;
+}
+
+$arrowPosition: right 5px center;
+
+$unsortedBlack: url(data:image/gif;base64,R0lGODlhFQAJAIAAACMtMP///yH5BAEAAAEALAAAAAAVAAkAAAIXjI+AywnaYnhUMoqt3gZXPmVg94yJVQAAOw==);
+$sortAscBlack: url(data:image/gif;base64,R0lGODlhFQAEAIAAACMtMP///yH5BAEAAAEALAAAAAAVAAQAAAINjI8Bya2wnINUMopZAQA7);
+$sortDescBlack: url(data:image/gif;base64,R0lGODlhFQAEAIAAACMtMP///yH5BAEAAAEALAAAAAAVAAQAAAINjB+gC+jP2ptn0WskLQA7);
+
+$unsortedWhite: url(data:image/gif;base64,R0lGODlhFQAJAIAAAP///////yH5BAEAAAEALAAAAAAVAAkAAAIXjI+AywnaYnhUMoqt3gZXPmVg94yJVQAAOw==);
+$sortAscWhite: url(data:image/gif;base64,R0lGODlhFQAEAIAAAP///////yH5BAEAAAEALAAAAAAVAAQAAAINjI8Bya2wnINUMopZAQA7);
+$sortDescWhite: url(data:image/gif;base64,R0lGODlhFQAEAIAAAP///////yH5BAEAAAEALAAAAAAVAAQAAAINjB+gC+jP2ptn0WskLQA7);
+
+@function set-lightness($a, $b) {
+  @if (lightness($headerBackground) >= 50) {
+    @return $a;
+  } @else {
+    @return $b;
+  }
+}
+@mixin headerText {
+  color: $base-color;
+}
+
+@mixin unsorted {
+  background-image: set-lightness($unsortedBlack, $unsortedWhite);
+}
+@mixin sortAsc {
+  background-image: set-lightness($sortAscBlack, $sortAscWhite);
+}
+@mixin sortDesc {
+  background-image: set-lightness($sortDescBlack, $sortDescWhite);
+}
+
+.#{$theme} {
+  font-size: 0.9rem;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #CEDADE;
+  th {
+    &:focus {
+      outline: none;
+    }
+    &.sorter-false {
+      background-image: none !important;
+    }
+  }
+  th,
+  td {
+    border-bottom: 1px solid #CEDADE;
+  }
+  tr:nth-last-child(1) > td {
+    border: none;
+  }
+  th,
+  thead td {
+    font-weight: 600;
+    background-color: $headerBackground;
+    @include headerText;
+    padding: $overallPadding;
+  }
+
+  tbody td,
+  tfoot th,
+  tfoot td {
+    padding: $overallPadding;
+    vertical-align: middle;
+  }
+
+  /* style header */
+  .tablesorter-header {
+    @include unsorted;
+    background-repeat: no-repeat;
+    background-position: $arrowPosition;
+    padding: $headerPadding;
+    cursor: pointer;
+    background-color: $light;
+  }
+
+  .tablesorter-header.sorter-false {
+    cursor: default;
+    padding: $overallPadding;
+  }
+
+  .tablesorter-headerAsc {
+    @include sortAsc;
+  }
+
+  .tablesorter-headerDesc {
+    @include sortDesc;
+  }
+
+  /* tfoot */
+  tfoot .tablesorter-headerAsc,
+  tfoot .tablesorter-headerDesc {
+    background-image: none;
+  }
+
+  .disabled {
+    opacity: 0.5;
+    filter: alpha(opacity=50);
+    cursor: not-allowed;
+  }
+
+  tbody {
+    td {
+      @include allRows;
+      padding: $overallPadding;
+      vertical-align: middle;
+      &:nth-child(3) {
+        word-break: break-word;
+      }
+    }
+
+    tr.odd > td {
+      @include oddRows;
+    }
+    tr.even > td {
+      @include evenRows;
+    }
+  }
+  .edit-count {
+    height: 26px;
+    border-radius: 4px;
+    border: 1px solid #CEDADE;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  tbody > tr.hover td,
+  tbody > tr:hover td,
+  tbody > tr:hover + tr.tablesorter-childRow > td,
+  tbody > tr:hover + tr.tablesorter-childRow + tr.tablesorter-childRow > td,
+  tbody > tr.even.hover > td,
+  tbody > tr.even:hover > td,
+  tbody > tr.even:hover + tr.tablesorter-childRow > td,
+  tbody > tr.even:hover + tr.tablesorter-childRow + tr.tablesorter-childRow > td {
+    @include evenHovered;
+  }
+  tbody > tr.odd.hover > td,
+  tbody > tr.odd:hover > td,
+  tbody > tr.odd:hover + tr.tablesorter-childRow > td,
+  tbody > tr.odd:hover + tr.tablesorter-childRow + tr.tablesorter-childRow > td {
+    @include oddHovered;
+  }
+
+  .tablesorter-processing {
+    background-image: $processingIcon;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+
+  tr.odd td.primary {
+    background-color: $primaryOdd;
+  }
+  td.primary,
+  tr.even td.primary {
+    background-color: $primaryEven;
+  }
+  tr.odd td.secondary {
+    background-color: $secondaryOdd;
+  }
+  td.secondary,
+  tr.even td.secondary {
+    background-color: $secondaryEven;
+  }
+  tr.odd td.tertiary {
+    background-color: $tertiaryOdd;
+  }
+  td.tertiary,
+  tr.even td.tertiary {
+    background-color: $tertiaryEven;
+  }
+
+  caption {
+    background-color: $captionBackground;
+  }
+
+  .tablesorter-filter-row input,
+  .tablesorter-filter-row select {
+    width: 98%;
+    height: auto;
+    margin: 0;
+    padding: $overallPadding;
+    color: $filterElementTextColor;
+    background-color: $filterElementBkgd;
+    border: $filterElementBorder;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    @include filterWidgetTransition;
+  }
+  .tablesorter-filter-row {
+    background-color: $filterCellBackground;
+  }
+  .tablesorter-filter-row td {
+    text-align: center;
+    background-color: $filterCellBackground;
+    line-height: normal;
+    text-align: center;
+    @include filterWidgetTransition;
+  }
+  .tablesorter-filter-row.hideme td {
+    padding: calc($filterRowHiddenHeight / 2);
+    margin: 0;
+    line-height: 0;
+    cursor: pointer;
+  }
+  .tablesorter-filter-row.hideme * {
+    height: 1px;
+    min-height: 0;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    opacity: 0;
+    filter: alpha(opacity=0);
+  }
+  .filtered {
+    display: none;
+  }
+  .tablesorter-errorRow td {
+    text-align: center;
+    cursor: pointer;
+    background-color: $errorBackground;
+  }
+
+  tr.move-conflicts > td {
+    background-color: #fef0f1;
+  }
+}
+
+.grid-third {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.table {
+  &-wrapper {
+    border-radius: 4px;
+    overflow: hidden;
+    outline: 1px solid #cedade;
+  }
+}
+
+tr.reddish td {
+  background-color: #FFDCDD !important;
+}

@@ -1,0 +1,370 @@
+export default {
+  "id": 1885,
+  "is_package": false,
+  "package_price": 0,
+  "user_package_price": 0,
+  "onlyUserPrice": false,
+  "priceDisplayTranslated": "st",
+  "priceDisplayTranslatedFull": "st",
+  "userPrice": 2015.2,
+  "discount": "20",
+  "amount": 1,
+  "stock": "0",
+  "primary_id": "cl-123",
+  "description": "Hi-Vis certifierad skaljacka i vatten- och vindt\u00e4tt material med mekanisk stretch. Bra andasegenskaper och tejpade s\u00f6mmar. Jackan har en modern design och en kroppsn\u00e4ra passform f\u00f6r att ge optimala f\u00f6ruts\u00e4ttningar under hela arbetsdagen.\r\n- Vatten- och vindt\u00e4t med bra andasegenskaper och tejpade s\u00f6mmar.\r\n- Tv\u00e5lagerstyg, d\u00e4r yttertyg och membran \u00e4r ihop laminerade.\r\n- Fodrad med mesh.\r\n- Kroppsn\u00e4ra passform.\r\n- F\u00f6rl\u00e4ngd rygg f\u00f6r att h\u00e5lla svanken varm.\r\n- L\u00e4tt \u00e5tkomst till byxans framfickor.\r\n- Frontsl\u00e5 som ger bra skydd mot vind och minskar slitage p\u00e5 dragkedja.\r\n- Vattenavvisande dragkedjor i br\u00f6stficka, sidfickor samt ventilation.\r\n- Reglerbar huva.\r\n- Reglerbar i nederkant f\u00f6r b\u00e4sta passform.\r\n- Reglerbar i \u00e4rmslut med res\u00e5r.\r\n- Br\u00f6stficka och sidfickor med inf\u00e4lld svart reflex.\r\n- FlexiCom-reflexer med h\u00f6g h\u00e5llbarhet och innovativ design g\u00f6r plagget f\u00f6ljsamt och sk\u00f6nt att anv\u00e4nda.\r\n- Fickor och h\u00e5llare: En br\u00f6stficka, tv\u00e5 sidfickor samt h\u00e4lla f\u00f6r ID-kort. En innerficka med dragkedja.\r\n- Material och gramvikt: 100% polyester. 148 g\/m2.\r\n\r\nCertifierad enligt: EN ISO 20471:2013 Klass 3, EN 343:2019 4,4,X",
+  "files": [],
+  "name": "Skaljacka L.Brador 2221P Aereo",
+  "type": "clothes",
+  "image": "https:\/\/cot-portal.qa.develit.se\/images\/default-product-img.png",
+  "images": [],
+  "price": "2519.00",
+  "article_number": "JCKT155595",
+  "unit": "st",
+  "report_count": null,
+  "quantity_per_package": 1,
+  "sell_as": 0,
+  "sell_as_locked": 0,
+  "elements": null,
+  "sub_prices": {
+    "package_prices": [],
+    "show_only_user_price": false
+  },
+  "belstroj_price": "0.00",
+  "cost_price": "1259.00",
+  "stockOnLager": 0,
+  "relatedProducts": {
+    "cl-108": {
+      "id": 1869,
+      "primary_id": "cl-108",
+      "category_id": 524,
+      "name": "Softshell jacka L.Brador 289P",
+      "description": "- I mjuk softshell f\u00f6r ett bekv\u00e4mt plagg med bra stretchegenskaper.\r\n- Vattenavvisande och vindt\u00e4t med bra andasegenskaper.\r\n- Innermaterial i mjuk fleece.\r\n- Reglerbar i nederkant f\u00f6r b\u00e4sta passform.\r\n\r\nEn br\u00f6stficka, tv\u00e5 sidfickor samt tv\u00e5 innerfickor.\r\nMaterial och gramvikt: 91% polyester, 9% spandex. 3M-reflex. 330 g\/m2.\r\nCertifierad enligt: EN ISO 20471:2013: XS-S Klass 2, M-> Klass 3",
+      "type": "clothes",
+      "image": "https:\/\/cot-portal.qa.develit.se\/images\/default-product-img.png",
+      "price": "1439.00",
+      "cost_price": "719.00",
+      "belstroj_price": "0.00",
+      "slug": "softshell-jacka-lbrador-289p",
+      "customer_id": null,
+      "parent": null,
+      "created_at": "2024-04-30T22:01:17.000000Z",
+      "updated_at": "2024-04-30T22:01:28.000000Z",
+      "article_number": "JCKT136620",
+      "unit": "st",
+      "report_count": null,
+      "quantity_per_package": 1,
+      "sell_as": 0,
+      "sell_as_locked": 0,
+      "elements": null,
+      "images": []
+    },
+    "cl-115": {
+      "id": 1877,
+      "primary_id": "cl-115",
+      "category_id": 524,
+      "name": "Vinterjacka L.Brador 430P Heavy",
+      "description": "- Varmfodrad.\r\n- V\u00e4vens struktur ger ett t\u00e5ligt plagg.\r\n- Vattent\u00e4t och vindt\u00e4t med bra andasegenskaper och tejpade s\u00f6mmar.\r\n- Kroppsn\u00e4ra passform.\r\n- F\u00f6rl\u00e4ngd rygg f\u00f6r att h\u00e5lla svanken varm.\r\n- Trippel frontsl\u00e5 skyddar dragkedjan mot slitage, ger bra vindskydd och framf\u00f6rallt skydd mot att v\u00e4ta tr\u00e4nger in.\r\n- T\u00e4ckta dragkedjor f\u00f6r att f\u00f6rhindra att v\u00e4ta tr\u00e4nger in.\r\n- Reglerbar i midja och nederkant f\u00f6r b\u00e4sta passform.\r\n- Reglerbar och avtagbar huva.\r\n- Fleecefodrade fickor och inv\u00e4ndigt fleecefodrad krage som \u00e4r extra h\u00f6g i nacken.\r\n- F\u00f6rb\u00f6jda \u00e4rmar.\r\n- Stickad innermudd med tumgrepp i \u00e4rmslut.\r\n- Reflexerna \u00e4r f\u00f6ljsamma, ger viss stretch och har bra andasegenskaper samt har h\u00f6gre h\u00e5llbarhet d\u00e5 de st\u00e5r emot n\u00f6tning b\u00e4ttre - -vid tv\u00e4tt.\r\n\r\nTv\u00e5 br\u00f6stfickor varav den h\u00f6gra med band f\u00f6r ID-kort. En br\u00f6stinnerficka med \u00e5tkomst utan att \u00f6ppna jackan. Tv\u00e5 sidfickor, tv\u00e5 innerfickor varav den ena genomskinlig f\u00f6r att se\/anv\u00e4nda smartphone utan att ta ur den fr\u00e5n fickan. \u00d6gla f\u00f6r headset. Greppv\u00e4nliga zippullers och dragskor.\r\nMaterial och gramvikt: 100% polyester. 265 g\/m2. 3M-reflex.\r\nCertifierad enligt: EN ISO 20471:2013 Klass 3, EN 342:2017, EN 343:2003+A1:2007 3,1",
+      "type": "clothes",
+      "image": "https:\/\/cot-portal.qa.develit.se\/images\/default-product-img.png",
+      "price": "3318.00",
+      "cost_price": "1659.00",
+      "belstroj_price": "0.00",
+      "slug": "vinterjacka-lbrador-430p-heavy",
+      "customer_id": null,
+      "parent": null,
+      "created_at": "2024-04-30T22:01:18.000000Z",
+      "updated_at": "2024-04-30T22:01:28.000000Z",
+      "article_number": "JCKT145475",
+      "unit": "st",
+      "report_count": null,
+      "quantity_per_package": 1,
+      "sell_as": 0,
+      "sell_as_locked": 0,
+      "elements": null,
+      "images": []
+    },
+    "cl-68": {
+      "id": 1840,
+      "primary_id": "cl-68",
+      "category_id": 530,
+      "name": "College tr\u00f6ja Basic svart",
+      "description": "Rundhalsad sweatshirt i unisexmodell med borstad insida, ribb i mudd och avslut nedtill. \r\n\r\nMaterial:65% polyester och 35% bomull.\r\nVikt:280 g\/m2\r\nHals:Rund\r\n\u00c4rm:L\u00e5ng \u00e4rm",
+      "type": "clothes",
+      "image": "https:\/\/cot-portal.qa.develit.se\/images\/default-product-img.png",
+      "price": "262.00",
+      "cost_price": "115.00",
+      "belstroj_price": "0.00",
+      "slug": "college-troja-basic-svart",
+      "customer_id": null,
+      "parent": null,
+      "created_at": "2024-04-30T22:01:14.000000Z",
+      "updated_at": "2024-04-30T22:01:28.000000Z",
+      "article_number": "ZPHD86020",
+      "unit": "st",
+      "report_count": null,
+      "quantity_per_package": 1,
+      "sell_as": 0,
+      "sell_as_locked": 0,
+      "elements": null,
+      "images": []
+    }
+  },
+  "category": "Jackor",
+  "attributes": [
+    {
+      "label": "Size",
+      "values": [
+        {
+          "id": 14,
+          "attribute_id": 2,
+          "value": "XS"
+        },
+        {
+          "id": 15,
+          "attribute_id": 2,
+          "value": "S"
+        },
+        {
+          "id": 16,
+          "attribute_id": 2,
+          "value": "M"
+        },
+        {
+          "id": 17,
+          "attribute_id": 2,
+          "value": "L"
+        },
+        {
+          "id": 18,
+          "attribute_id": 2,
+          "value": "XL"
+        },
+        {
+          "id": 19,
+          "attribute_id": 2,
+          "value": "XXL"
+        },
+        {
+          "id": 20,
+          "attribute_id": 2,
+          "value": "XXXL"
+        }
+      ]
+    }
+  ],
+  "params": [
+    {
+      "name": "Antal per frp",
+      "value": "1 st"
+    }
+  ],
+  "contacts": [
+    {
+      "id": 2204,
+      "name": "adasdasd asd asd",
+      "email": "jonasxxmagnusson@gmail.com",
+      "phone": "asdasd",
+      "type": 1,
+      "has_account": null,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 2204,
+      "phone_number": "asdasd"
+    },
+    {
+      "id": 3932,
+      "name": "admin",
+      "email": "admin@develit.se",
+      "phone": "0633790097",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 3932,
+      "phone_number": "0633790097"
+    },
+    {
+      "id": 1887,
+      "name": "Aleksandr Gorobets",
+      "email": "test229696969663@email.com",
+      "phone": "46736458736",
+      "type": 2,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 1887,
+      "phone_number": "46736458736"
+    },
+    {
+      "id": 2263,
+      "name": "Alexej 2 Test 2",
+      "email": "test223@email.com",
+      "phone": "0752589654",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 2263,
+      "phone_number": "0752589654"
+    },
+    {
+      "id": 2262,
+      "name": "Alexej Samsonenko Test",
+      "email": "test222@email.com",
+      "phone": "0752589654",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 2262,
+      "phone_number": "0752589654"
+    },
+    {
+      "id": 3930,
+      "name": "craft",
+      "email": "craft@develit.se",
+      "phone": "0633790094",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3930,
+      "phone_number": "0633790094"
+    },
+    {
+      "id": 3936,
+      "name": "CreateSitePrimaryAdmin",
+      "email": "CreateSitePrimaryAdmin@qwe.qwe",
+      "phone": "0633390090",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 3936,
+      "phone_number": "0633390090"
+    },
+    {
+      "id": 3934,
+      "name": "CreateSitePrimaryCraft",
+      "email": "CreateSitePrimaryCraft@qwe.qwe",
+      "phone": "0633790390",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3934,
+      "phone_number": "0633790390"
+    },
+    {
+      "id": 3933,
+      "name": "CreateSitePrimaryNoAcc",
+      "email": "CreateSitePrimary@qwe.qwe",
+      "phone": "0633793090",
+      "type": 1,
+      "has_account": null,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3933,
+      "phone_number": "0633793090"
+    },
+    {
+      "id": 3935,
+      "name": "CreateSitePrimaryUser",
+      "email": "CreateSitePrimaryUser@qwe.qwe",
+      "phone": "06337900923",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3935,
+      "phone_number": "06337900923"
+    },
+    {
+      "id": 3073,
+      "name": "EVgeniy",
+      "email": "evgeniy.khvan@develit.se",
+      "phone": "3805555555",
+      "type": 9,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 3073,
+      "phone_number": "3805555555"
+    },
+    {
+      "id": 3929,
+      "name": "No acc",
+      "email": "noacc@develit.se",
+      "phone": "0633790091",
+      "type": 1,
+      "has_account": null,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3929,
+      "phone_number": "0633790091"
+    },
+    {
+      "id": 3937,
+      "name": "SecondaryAdmin",
+      "email": "SecondaryAdmin@qwe.qwe",
+      "phone": "0633730090",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 0,
+      "primary_id": 3937,
+      "phone_number": "0633730090"
+    },
+    {
+      "id": 3928,
+      "name": "test",
+      "email": "test@test.se",
+      "phone": "0633790093",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3928,
+      "phone_number": "0633790093"
+    },
+    {
+      "id": 2203,
+      "name": "Test From Checkout 2",
+      "email": "test+2@alegor.se",
+      "phone": "343456",
+      "type": 1,
+      "has_account": null,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 2203,
+      "phone_number": "343456"
+    },
+    {
+      "id": 3931,
+      "name": "user",
+      "email": "user@develit.se",
+      "phone": "0633790095",
+      "type": 1,
+      "has_account": 1,
+      "is_shop_admin": 0,
+      "size_id": 0,
+      "primary_id": 3931,
+      "phone_number": "0633790095"
+    },
+    {
+      "id": 3326,
+      "name": "Vadim Krivolanenko",
+      "email": "vadim.krivolanenko@develit.se",
+      "phone": "0633790090",
+      "type": 4,
+      "has_account": 1,
+      "is_shop_admin": 1,
+      "size_id": 73,
+      "primary_id": 3326,
+      "phone_number": "0633790090"
+    }
+  ],
+  "success": true,
+  "account_type": 1,
+  "current_user_id": 3928
+}

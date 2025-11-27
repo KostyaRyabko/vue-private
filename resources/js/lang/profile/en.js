@@ -1,0 +1,32 @@
+export default {
+  user_info:                                  'User info',
+  name:                                       'Name',
+  email:                                      'Email',
+  phone:                                      'Phone',
+  title:                                      'Title',
+  user_rights:                                'User rights',
+
+  password:                                   'Password',
+  password_rules:                             'Password must contain at least 8 symbols, 1 capital letter, 1 number.',
+  current_password:                           'Current password',
+  new_password:                               'New password',
+  confirm_password:                           'Confirm password',
+  change_password:                            'Change password',
+  password_updated:                           'New password set successfully',
+  old_password:                               'Current password is incorrect',
+  password_must_contain_uppercase_and_number: 'Password must contain at least 8 symbols, 1 capital letter, 1 number',
+  passwords_must_match:                       'Passwords do not match',
+
+
+  my_company:                                 'My company',
+  company_info:                               'Company Info',
+  address:                                    'Address',
+  postal_code:                                'Postal code',
+  city:                                       'City',
+  economic_info:                              'Economic Info',
+  vat_registration_number:                    'VAT registration number',
+  billing_email:                              'Billing email',
+  extra_billing_email:                        'Extra billing email',
+  responsible_seller:                         'Responsible Seller',
+  data_saved:                                 'New data saved succesfully',
+}

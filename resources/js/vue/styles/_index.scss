@@ -1,0 +1,53 @@
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.flex-left {
+  @extend .flex;
+  justify-content: flex-start;
+}
+
+.flex-center {
+  @extend .flex;
+  justify-content: center;
+}
+
+.flex-right {
+  @extend .flex;
+  justify-content: flex-end;
+}
+
+.flex-between {
+  @extend .flex;
+  justify-content: space-between;
+}
+
+.ellipsis-2-lines {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.absolute-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* @@@ Popper @@ */
+:deep(.popper) {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #415963;
+  background: #F5F8FA;
+  box-shadow: 0 4px 8px #00000030;
+  text-align: center;
+  width: 192px;
+}
+
+:deep(.popper #arrow::before) {
+  background: #F5F8FA;
+}

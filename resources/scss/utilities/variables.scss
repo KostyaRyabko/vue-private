@@ -1,0 +1,13 @@
+@import 'colors';
+
+// Base
+$transition: all 0.15s ease-in-out;
+$shadow: 0 4px 12px rgba($base-strong, 0.05);
+$elem-border-radius: 0.15rem;
+$box-border-radius: 0.25rem;
+
+$radius: (
+  button: 10px,
+  input: 4px,
+  message: 10px,
+);

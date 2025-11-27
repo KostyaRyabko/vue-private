@@ -1,0 +1,80 @@
+/* =============================================================================
+   MAIN
+   ========================================================================== */
+
+/**
+ * This is main SCSS file. We import every partial into this file. Do not remove
+ * partials if you don't need them, comment them out instead.
+ */
+
+/* Charset
+   ========================================================================== */
+
+@charset "UTF-8";
+
+
+
+/* Partials
+   ========================================================================== */
+
+$spacers: (
+  'auto': auto,
+  '0': 0,
+  '1': 10px,
+  '2': 20px,
+  '3': 30px,
+  '4': 40px,
+  '5': 50px,
+  '6': 60px,
+);
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-gray: #ecf0f1;
+$color-blue: #2b7fff;
+$color-primary: #4a6671;
+
+$colors: (
+  'white': $color-white,
+  'black': $color-black,
+  'gray': $color-gray,
+  'blue': $color-blue,
+  'primary': $color-primary,
+);
+
+@import 'settings';
+@import 'reset';
+@import 'page';
+@import 'images';
+@import 'typography';
+@import 'table';
+@import 'grid';
+@import 'preheader';
+@import 'buttons';
+@import 'hero';
+@import 'utilities';
+
+/* stylelint-disable */
+$main-container-border-radius: 1rem;
+
+.main-wrapper__inner {
+  table.container {
+    &:nth-child(2) {
+      > tr {
+        > td {
+          border-top-left-radius: $main-container-border-radius;
+          border-top-right-radius: $main-container-border-radius;
+        }
+      }
+    }
+    &:last-child {
+      > tr {
+        > td {
+          border-bottom-left-radius: $main-container-border-radius;
+          border-bottom-right-radius: $main-container-border-radius;
+        }
+      }
+    }
+  }
+}
+/* stylelint-enable */

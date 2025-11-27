@@ -1,0 +1,36 @@
+@import "../utilities/colors";
+
+.nav.nav-tabs {
+  margin-right: -10px;
+  margin-left: -10px;
+  border: none;
+  background: none;
+
+  .nav-item {
+    padding: 0;
+
+    .nav-link {
+      padding: 0;
+      border: none;
+      color: $accent-strong;
+
+      &:hover {
+        border: none;
+        color: $accent-strong;
+      }
+
+      &.active {
+        color: $accent-strong;
+        border-bottom: 2px solid $accent-strong;
+      }
+    }
+  }
+}
+
+.tab-pane.show {
+  height: auto;
+}
+
+.tab-pane.active {
+  animation: slide-down 2s ease-out;
+}

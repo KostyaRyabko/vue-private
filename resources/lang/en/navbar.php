@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'objects' => 'Sites',
+    'profile' => 'Profile',
+    'logout' => 'Log out',
+    'login' => 'Login',
+    'home' => 'Home',
+    'tool' => 'Rental',
+    'material' => 'Materials',
+    'orders' => 'Orders',
+    'wishlist' => 'Favorites',
+    'liveStats' => 'Stock statistics',
+    'sellersStats' => 'Sales statistics',
+    'statistic' => 'Statistics',
+    'about-us' => 'About Us',
+    'contact-us' => 'Contact Us',
+    'transfers' => 'Transfers',
+    'clothes' => 'Clothes',
+    'account' => 'Account',
+    'stock' => 'Stock',
+    'customer' => [
+        'customer' => 'Customer',
+        'contacts' => 'Contacts'
+    ],
+    'search' => 'What are you searching for?',
+    'cart' => 'Proceed to Checkout',
+    'terms_and_conditions' => 'Terms and conditions',
+    'loan' => 'Loan',
+    'boxes' => [
+        'category-1' => 'Rental',
+        'category-2' => 'Fastenings',
+        'category-3' => 'Consumptions and materials',
+    ],
+    'show_more' => 'Show more',
+    'no_results' => 'No results',
+    'police-report' => 'Police report',
+    'products' => 'Products',
+    'categories' => 'Categories',
+    'driver_order' => 'Route planning',
+];

@@ -1,0 +1,81 @@
+.cot-dropdown-box,
+.cot-vue-dropdown-box {
+  position: relative;
+
+  .cot-dropdown-heading {
+    width: 100%;
+    line-height: 38px;
+    font-weight: 400;
+    font-size: 14px;
+    color: $base-color;
+    border: 1px solid #CEDADE;
+    border-radius: 4px;
+    box-sizing: border-box;
+    padding-left: 16px;
+    padding-right: 16px;
+    position: relative;
+
+    &:after {
+      position: absolute;
+      right: 18px;
+      top: calc(50% - 1.5px);
+      content: '';
+      background-image: url("/assets/images/fliter-arrow-up.svg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      width: 9.3px;
+      height: 5.3px;
+      transform: rotate(180deg);
+      transition: .3s;
+      @media only screen and (max-width: 1100px) {
+        right: 8px;
+      }
+    }
+  }
+
+  .cot-dropdown-list {
+    position: absolute;
+    z-index: 10;
+    background: #FFFFFF;
+    left: 0;
+    top: 46px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 100%;
+    display: none;
+
+    .item {
+      width: 100%;
+
+      a,
+      span {
+        display: block;
+        width: 100%;
+        padding: 6px 16px;
+        color: #4F4F4F;
+        font-size: 14px;
+        line-height: 24px;
+        cursor: pointer;
+
+        &.active,
+        &:hover {
+          background-color: #D2DEEF;
+        }
+      }
+    }
+  }
+
+  &.active {
+    .cot-dropdown-heading {
+      outline: 3px solid #DFF8EB;
+      &:after {
+        transform: rotate(0deg);
+      }
+    }
+
+    .cot-dropdown-list {
+      display: block;
+    }
+  }
+}

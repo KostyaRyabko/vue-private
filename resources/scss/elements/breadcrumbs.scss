@@ -1,0 +1,27 @@
+.cot-breadcrumbs {
+  &-divider {
+    color: $base-color;
+    font-family: Mulish;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+    padding:  0 10px;
+  }
+  &-current {
+    color: $base-color;
+    font-family: Mulish;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+  }
+  a {
+    color: rgba(74, 102, 113, 0.60) !important;
+    font-family: Mulish;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px;
+  }
+}

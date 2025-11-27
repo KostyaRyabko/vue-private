@@ -1,0 +1,39 @@
+@import "../utilities/variables";
+@import "../utilities/colors";
+
+$item-padding: 0.6rem;
+
+.comment-card {
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  padding: $item-padding;
+  color: $base-color;
+
+  * {
+    color: $base-color;
+  }
+
+  .show-more {
+    cursor: pointer;
+
+    &:hover, &:hover * {
+      color: $base-strong;
+    }
+  }
+
+  .comment-text {
+    .editor input {
+      width: 100%;
+    }
+  }
+}
+
+.comments-list {
+  .comment-card {
+    margin-bottom: 1rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

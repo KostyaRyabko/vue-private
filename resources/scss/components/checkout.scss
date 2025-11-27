@@ -1,0 +1,34 @@
+@import "../utilities/variables";
+@import "../utilities/colors";
+
+.checkout-frame {
+  color: #4A6671; // --main-grey
+  border: 1px solid #CEDADE; // --functional-stroke
+  border-radius: 6px;
+  padding: 0;
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    background: #F5F8FA; // --main-pale-blue
+    border-bottom: 1px solid #CEDADE; // --functional-stroke
+    line-height: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+
+    img {
+      width: 12px;
+      height: 8px;
+
+      &.is-open {
+        scale: -1;
+      }
+    }
+  }
+
+  &__content {
+    padding: 1.5rem;
+  }
+}

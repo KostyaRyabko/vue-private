@@ -1,0 +1,38 @@
+@use 'sass:map';
+@import '../utilities/utilities';
+
+/*
+1. Info 'message is-info'
+2. Success 'message is-success'
+3. Warning 'message is-warning'
+4. Critic 'message is-critic'
+*/
+
+.message {
+  position: relative;
+  padding: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: map.get($radius, message);
+  &.invite-sent-popup {
+    margin-bottom: 0;
+    padding: 0.1rem 1rem;
+    position: absolute;
+    font-size: 0.875rem;
+    left: 0;
+    top: 0;
+  }
+}
+
+@mixin message($color, $type) {
+  .message.is-#{$type} {
+    color: darken($color, 25%);
+    background-color: rgba($color, 0.1);
+    border-color: rgba($color, 0.15);
+  }
+}
+
+@include message($accent-strong, 'info');
+@include message($warning-strong, 'warning');
+@include message($success-strong, 'success');
+@include message($critic-strong, 'critic');

@@ -1,0 +1,536 @@
+@use 'sass:map';
+
+// Variables
+$colors: (
+  primary: #dff8eb,
+  secondary: #4a6671,
+  danger: #f24a51,
+  success: #649e31,
+);
+
+$radius: (
+  box: 18px,
+  control: 10px,
+  checkbox: 4px,
+);
+
+$font-sizes: (
+  6: 0.875rem,
+  5: 1rem,
+  4: 1.275rem,
+  3: 1.525rem,
+  2: 1.725rem,
+  1: 2rem,
+);
+
+$buttons: (
+  primary: (
+    background: map.get($colors, primary),
+    color: map.get($colors, secondary),
+  ),
+  secondary: (
+    background: map.get($colors, secondary),
+    color: white,
+  ),
+  light: (
+    background: #f3f3f3,
+    color: map.get($colors, secondary),
+  ),
+  success: (
+    background: rgba(map.get($colors, success), 0.1),
+    color: map.get($colors, success),
+  ),
+);
+
+$alert-border-radius: map.get($radius, box);
+
+// Vendors
+@import '~bootstrap/scss/bootstrap-reboot';
+@import '~bootstrap/scss/bootstrap-grid';
+@import '~bootstrap/scss/alert';
+@import '~bootstrap/scss/utilities/text';
+@import '~bootstrap/scss/utilities/sizing';
+@import '~bootstrap/scss/utilities/overflow';
+@import '~bootstrap/scss/mixins/breakpoints';
+
+// Layout
+html {
+  scroll-behavior: smooth;
+  font-size: 14px;
+
+  @include media-breakpoint-up(lg) {
+    font-size: 16px;
+  }
+
+  ::selection {
+    background-color: rgba(map.get($colors, success), 0.7);
+    color: white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 0.6rem;
+    height: 0.6rem;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(map.get($colors, success), 0.6);
+  }
+
+  ::-webkit-scrollbar-track {
+    background: rgba(map.get($colors, success), 0.2);
+  }
+}
+
+body {
+  font-family: 'Mulish', sans-serif;
+  color: #333;
+  line-height: 1.55;
+  font-size: 1rem;
+  overflow-x: hidden;
+  position: relative;
+  min-width: 320px;
+  font-weight: 400;
+}
+
+// Text
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+  margin-bottom: 0.5em;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: map.get($font-sizes, 1);
+}
+
+h2 {
+  font-size: map.get($font-sizes, 2);
+}
+
+h3 {
+  font-size: map.get($font-sizes, 3);
+}
+
+h4 {
+  font-size: map.get($font-sizes, 4);
+}
+
+h5 {
+  font-size: map.get($font-sizes, 5);
+}
+
+h6 {
+  font-size: map.get($font-sizes, 6);
+}
+
+// Links
+a {
+  color: map.get($colors, danger);
+  text-decoration: underline;
+
+  &:hover {
+    color: rgba(map.get($colors, danger), 0.9);
+    text-decoration: none;
+  }
+}
+
+// Styles
+[x-cloak] {
+  display: none;
+}
+
+.logo {
+  color: white;
+}
+
+.preloader {
+  position: fixed;
+  background-color: map.get($colors, secondary);
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .loader {
+    color: map.get($colors, primary);
+    font-size: 45px;
+    text-indent: -9999em;
+    overflow: hidden;
+    width: 1em;
+    height: 1em;
+    border-radius: 50%;
+    position: relative;
+    transform: translateZ(0);
+    animation: mltShdSpin 1.7s infinite ease, round 1.7s infinite ease;
+  }
+
+  @keyframes mltShdSpin {
+    0% {
+      box-shadow: 0 -0.83em 0 -0.4em, 0 -0.83em 0 -0.42em, 0 -0.83em 0 -0.44em, 0 -0.83em 0 -0.46em,
+        0 -0.83em 0 -0.477em;
+    }
+    5%,
+    95% {
+      box-shadow: 0 -0.83em 0 -0.4em, 0 -0.83em 0 -0.42em, 0 -0.83em 0 -0.44em, 0 -0.83em 0 -0.46em,
+        0 -0.83em 0 -0.477em;
+    }
+    10%,
+    59% {
+      box-shadow: 0 -0.83em 0 -0.4em, -0.087em -0.825em 0 -0.42em, -0.173em -0.812em 0 -0.44em,
+        -0.256em -0.789em 0 -0.46em, -0.297em -0.775em 0 -0.477em;
+    }
+    20% {
+      box-shadow: 0 -0.83em 0 -0.4em, -0.338em -0.758em 0 -0.42em, -0.555em -0.617em 0 -0.44em,
+        -0.671em -0.488em 0 -0.46em, -0.749em -0.34em 0 -0.477em;
+    }
+    38% {
+      box-shadow: 0 -0.83em 0 -0.4em, -0.377em -0.74em 0 -0.42em, -0.645em -0.522em 0 -0.44em,
+        -0.775em -0.297em 0 -0.46em, -0.82em -0.09em 0 -0.477em;
+    }
+    100% {
+      box-shadow: 0 -0.83em 0 -0.4em, 0 -0.83em 0 -0.42em, 0 -0.83em 0 -0.44em, 0 -0.83em 0 -0.46em,
+        0 -0.83em 0 -0.477em;
+    }
+  }
+
+  @keyframes round {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: map.get($colors, secondary);
+}
+
+.box {
+  $padding: 20px;
+  border-radius: map.get($radius, box);
+  background-color: white;
+  &-header,
+  &-body,
+  &-footer {
+    padding: $padding;
+  }
+
+  &-header {
+    border-bottom: 1px solid rgba(map.get($colors, secondary), 0.15);
+  }
+
+  &-footer {
+    border-top: 1px solid rgba(map.get($colors, secondary), 0.15);
+  }
+}
+
+// Buttons
+@keyframes button-loading-rotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.btn {
+  display: inline-block;
+  position: relative;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: map.get($radius, control);
+  text-align: center;
+  cursor: pointer;
+  word-break: break-word;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1;
+  background-color: transparent;
+  color: inherit;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 100%;
+
+  &.is-small {
+    padding: 0.5rem 1rem;
+    &.is-squared {
+      padding: 0.5rem;
+    }
+  }
+
+  &:not(.is-small).is-squared {
+    padding: 1rem;
+  }
+
+  svg {
+    width: 1em;
+    height: 1em;
+  }
+
+  &:not(.is-squared) {
+    svg {
+      margin-left: 0.25em;
+    }
+  }
+
+  &:hover,
+  &:active,
+  &:focus {
+    outline: none;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &[disabled],
+  &.is-loading {
+    pointer-events: none;
+    touch-action: none;
+    user-select: none;
+    cursor: default;
+  }
+
+  &.is-loading {
+    color: transparent !important;
+    &::after {
+      content: '';
+      width: 1.5em;
+      height: 1.5em;
+      position: absolute;
+      border-width: 2px;
+      border-style: solid;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      animation: button-loading-rotate 1s ease-in-out infinite;
+    }
+  }
+
+  @each $name, $button in $buttons {
+    $background: map.get($button, background);
+    $color: map.get($button, color);
+
+    &.is-#{$name} {
+      background-color: $background;
+      color: $color;
+      border: 1px solid transparent;
+
+      &:hover {
+        background-color: darken($background, 3%);
+      }
+      &:active {
+        background-color: darken($background, 6%);
+      }
+      &:focus {
+        box-shadow: 0 0 0 0.15rem rgba($background, 0.2);
+      }
+      &.is-loading {
+        &::after {
+          border-color: rgba($color, 0.15);
+          border-top-color: $color;
+        }
+      }
+
+      &[disabled] {
+        opacity: 0.9;
+        background-color: #f3f3f3;
+        color: map.get($colors, secondary);
+      }
+    }
+  }
+}
+
+// Forms
+.form {
+  $focus-shadow: 0 0 0 0.2rem rgba(map.get($colors, secondary), 0.2);
+  $border: 1px solid rgba(map.get($colors, secondary), 0.15);
+  $background: rgba(map.get($colors, secondary), 0.02);
+
+  &-group {
+    padding-bottom: 0.5rem;
+  }
+
+  &-label {
+    margin-bottom: 0;
+    display: inline-block;
+    width: 100%;
+    font-size: map.get($font-sizes, 6);
+
+    &.required::after {
+      content: ' *';
+      color: map.get($colors, danger);
+    }
+  }
+
+  &-control {
+    border-radius: map.get($radius, control);
+    padding: 0.75rem 1rem;
+    display: inline-block;
+    width: 100%;
+    background-color: $background;
+    border: $border;
+    line-height: inherit;
+    &::placeholder {
+      color: rgba(map.get($colors, secondary), 0.5);
+      opacity: 1;
+    }
+    &:focus {
+      outline: none;
+      border-color: rgba(map.get($colors, secondary), 0.4);
+      box-shadow: $focus-shadow;
+      background-color: white;
+    }
+    &[disabled] {
+      opacity: 0.7;
+    }
+  }
+
+  // Check
+  &-check {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+
+    &:focus ~ .form-label::before {
+      box-shadow: $focus-shadow;
+    }
+
+    ~ .form-label {
+      cursor: pointer;
+      position: relative;
+      width: auto;
+      padding-left: 1.75rem;
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        width: 1.25rem;
+        height: 1.25rem;
+        left: 0;
+        top: 0;
+      }
+
+      &::before {
+        pointer-events: none;
+        z-index: 1;
+        border: $border;
+        background: $background;
+      }
+
+      &::after {
+        z-index: 2;
+        transform: scale(0);
+        opacity: 0;
+      }
+    }
+
+    &[disabled] {
+      ~ .form-label {
+        cursor: not-allowed;
+        opacity: 0.4;
+
+        &::before,
+        &::after {
+          opacity: 0.7 !important;
+        }
+      }
+    }
+
+    &:checked {
+      ~ .form-label {
+        &::after {
+          opacity: 1;
+        }
+        &::before {
+          border: 1px solid rgba(map.get($colors, secondary), 0.5);
+        }
+      }
+    }
+
+    // Type radio
+    &[type='radio'] {
+      ~ [class*='label'] {
+        &::before,
+        &::after {
+          border-radius: 50%;
+        }
+      }
+      &:checked ~ [class*='label']::after {
+        transform: scale(0.6);
+        background-color: map.get($colors, secondary);
+      }
+    }
+
+    // Type checkbox
+    &[type='checkbox'] {
+      ~ [class*='label'] {
+        &::before,
+        &::after {
+          border-radius: map.get($radius, checkbox);
+        }
+      }
+      &:checked ~ [class*='label']::after {
+        transform: scale(0.8);
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='3' stroke='%234a6671'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M4.5 12.75l6 6 9-13.5' /%3E%3C/svg%3E")
+          no-repeat center / contain;
+      }
+    }
+  }
+}
+
+textarea.form-control {
+  resize: none;
+}
+
+// Colleagues
+.colleagues {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  border-radius: map.get($radius, box);
+  overflow: hidden;
+  outline: 1px solid rgba(map.get($colors, secondary), 0.1);
+
+  &-wrapper {
+    overflow-x: auto;
+    padding: 1px;
+  }
+
+  thead {
+    background-color: map.get($colors, primary);
+  }
+
+  tbody {
+    background-color: white;
+  }
+
+  tr + tr {
+    border-top: 1px solid rgba(map.get($colors, secondary), 0.1);
+  }
+
+  th,
+  td {
+    padding: 0.55rem 0.75rem;
+  }
+}
